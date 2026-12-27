@@ -76,6 +76,7 @@
     select { cursor: pointer; }
     .date-inputs { display: inline-flex; align-items: center; gap: 10px; }
     .date-inputs input[type="date"] { width: 142px; flex: none; }
+    .date-inputs .date-sep { min-width: 14px; text-align: center; }
     button {
       background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
       border-radius: 8px; padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer;
@@ -108,8 +109,7 @@
     .toolbar-right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
     .card {
-      perspective: 1200px; cursor: pointer;
-      border-radius: var(--radius); outline: none;
+      cursor: pointer; border-radius: var(--radius); outline: none;
     }
     @media (hover: hover) {
       .card { transition: transform .2s ease; }
@@ -117,17 +117,16 @@
       .card:hover .face { border-color: var(--accent); }
     }
     .card:focus-visible .card-inner { box-shadow: 0 0 0 2px var(--accent); }
-    .card-inner {
-      position: relative; width: 100%;
-      transform-style: preserve-3d; transition: transform .45s ease;
-    }
-    .card.flipped .card-inner { transform: rotateY(180deg); }
+    .card-inner { position: relative; width: 100%; }
     .face {
-      position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+      position: absolute; inset: 0;
+      opacity: 0; visibility: hidden; pointer-events: none;
+      transition: opacity .22s ease, visibility .22s ease;
       background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
       padding: 16px 18px; display: flex; flex-direction: column; gap: 8px;
     }
-    .face.back { transform: rotateY(180deg); }
+    .card:not(.flipped) .front,
+    .card.flipped .back { opacity: 1; visibility: visible; pointer-events: auto; }
     .card-top { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); flex-wrap: wrap; }
     .source {
       font-weight: 600; color: var(--accent); background: var(--accent-soft);
@@ -180,7 +179,7 @@
       .label { min-width: 40px; }
       input[type="date"], input[type="search"], select { height: 40px; }
       .date-row {
-        display: grid; grid-template-columns: 40px 1fr auto 1fr;
+        display: grid; grid-template-columns: 40px minmax(0, 1fr) 16px minmax(0, 1fr);
         align-items: center; gap: 8px;
       }
       .date-row > .label { grid-column: 1; grid-row: 1; }
@@ -188,7 +187,7 @@
       .date-inputs { display: contents; }
       .date-inputs input[type="date"] { width: 100%; min-width: 0; font-size: 16px; padding: 6px 4px; }
       #dateFrom { grid-column: 2; grid-row: 2; }
-      .date-inputs .date-sep { grid-column: 3; grid-row: 2; }
+      .date-inputs .date-sep { grid-column: 3; grid-row: 2; text-align: center; }
       #dateTo { grid-column: 4; grid-row: 2; }
       .search-row input[type="search"] { width: 100%; min-width: 0; font-size: 16px; }
       .source-wrap > button { font-size: 16px; }
@@ -198,11 +197,8 @@
       .to-top { right: 12px; bottom: 12px; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .card-inner, .card, .to-top { transition: none; }
+      .card, .face, .to-top { transition: none; }
       .card:hover { transform: none; }
-      .card-inner { transform: none !important; }
-      .card.flipped .front { display: none; }
-      .card:not(.flipped) .back { display: none; }
     }
   </style>
 </head>
