@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hearing Industry Digest · 听力行业资讯</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --surface: #ffffff;
+      --surface-2: #f0f2f5;
+      --text: #1c2430;
+      --muted: #5c6878;
+      --border: #dde2ea;
+      --accent: #1a63c9;
+      --accent-soft: #eaf1fc;
+      --radius: 12px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14181f;
+        --surface: #1d232c;
+        --surface-2: #262e39;
+        --text: #e8edf4;
+        --muted: #9aa7b8;
+        --border: #323c49;
+        --accent: #6aa4ff;
+        --accent-soft: #22324a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 14px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 28px 20px 60px; }
+    header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 20px; }
+    h1 { font-size: 20px; font-weight: 600; margin: 0; }
+    h1 span { color: var(--muted); font-weight: 400; font-size: 15px; margin-left: 8px; }
+    .meta { color: var(--muted); font-size: 12px; }
+    .panel {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 16px 18px; margin-bottom: 20px;
+    }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .row + .row { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .label { font-size: 12px; color: var(--muted); min-width: 52px; }
+    input[type="date"], input[type="search"] {
+      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 13px;
+    }
+    input[type="search"] { flex: 1; min-width: 180px; }
+    button {
+      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer;
+    }
+    button:hover { border-color: var(--accent); }
+    button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    button.primary:disabled { opacity: .45; cursor: not-allowed; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px;
+      border: 1px solid var(--border); border-radius: 999px; background: var(--surface-2);
+      font-size: 12px; cursor: pointer; user-select: none;
+    }
+    .chip input { margin: 0; accent-color: var(--accent); }
+    .chip.count-zero { opacity: .5; }
+    .toolbar-right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
+    .card {
+      perspective: 1200px; min-height: 290px; cursor: pointer;
+      border-radius: var(--radius); outline: none;
+    }
+    .card:focus-visible .card-inner { box-shadow: 0 0 0 2px var(--accent); }
+    .card-inner {
+      position: relative; width: 100%; height: 100%; min-height: 290px;
+      transform-style: preserve-3d; transition: transform .45s ease;
+    }
+    .card.flipped .card-inner { transform: rotateY(180deg); }
+    .face {
+      position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 16px 18px; display: flex; flex-direction: column; gap: 8px;
+    }
+    .face.back { transform: rotateY(180deg); }
+    .card-top { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+    .source {
+      font-weight: 600; color: var(--accent); background: var(--accent-soft);
+      padding: 2px 8px; border-radius: 6px;
+    }
+    .card-top input[type="checkbox"] { margin-left: auto; width: 15px; height: 15px; accent-color: var(--accent); cursor: pointer; }
+    .face h2 { font-size: 15px; line-height: 1.45; font-weight: 600; margin: 2px 0 0; }
+    .face p { margin: 0; font-size: 13px; color: var(--muted); overflow: hidden; }
+    .face .comment {
+      margin-top: auto; padding: 10px 12px; border-left: 3px solid var(--accent);
+      background: var(--surface-2); border-radius: 0 8px 8px 0; color: var(--text); font-size: 13px;
+    }
+    .face .foot { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); }
+    .face a { color: var(--accent); text-decoration: none; }
+    .face a:hover { text-decoration: underline; }
+    .face .extra-sources { font-size: 11px; }
+    .face .more-links {
+      background: none; border: none; padding: 0; font-size: 11px;
+      color: var(--muted); cursor: pointer; text-decoration: underline dotted;
+    }
+    .face .more-links:hover { color: var(--accent); border: none; }
+    .face .more-list {
+      display: flex; flex-direction: column; gap: 3px; margin-top: 4px;
+      padding: 6px 8px; background: var(--surface-2); border-radius: 6px;
+    }
+    .face .more-list[hidden] { display: none; }
+    .face .more-list a { font-size: 11px; line-height: 1.4; overflow-wrap: anywhere; }
+    .empty { text-align: center; color: var(--muted); padding: 50px 0; }
+    @media (prefers-reduced-motion: reduce) { .card-inner { transition: none; } }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Hearing Industry Digest <span>听力行业资讯 · 中英双语</span></h1>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <section class="panel" aria-label="筛选与导出">
+    <div class="row">
+      <span class="label">日期</span>
+      <input type="date" id="dateFrom" aria-label="起始日期">
+      <span class="meta">至</span>
+      <input type="date" id="dateTo" aria-label="结束日期">
+      <button data-range="7">近 7 天</button>
+      <button data-range="30">近 30 天</button>
+      <button data-range="all">全部</button>
+      <input type="search" id="search" placeholder="搜索标题、概要或点评（中英文）" aria-label="搜索">
+    </div>
+    <div class="row">
+      <span class="label">来源</span>
+      <div class="chips" id="sourceChips"></div>
+      <button id="toggleSources">全选来源</button>
+    </div>
+    <div class="row">
+      <span class="label">导出</span>
+      <span class="meta" id="selectionInfo">已选 0 条</span>
+      <div class="toolbar-right">
+        <button id="selectVisible">全选当前结果</button>
+        <button id="clearSelection">清空选择</button>
+        <button id="exportMd" class="primary" disabled>导出 Markdown</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="grid" id="grid"></main>
+</div>
+
+<script src="data/items.js"></script>
+<script>
+(function () {
+  const all = Array.isArray(window.ITEMS) ? window.ITEMS : [];
+  const selected = new Set();
+  const itemSources = i => (Array.isArray(i.sources) && i.sources.length ? i.sources : [i.source].filter(Boolean));
+  const allSourceNames = () => [...new Set(all.flatMap(itemSources))];
+  const activeSources = new Set(allSourceNames());
+  const $ = id => document.getElementById(id);
+
+  const pad = n => String(n).padStart(2, '0');
+  const fmtDate = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  const daysAgo = n => { const d = new Date(); d.setDate(d.getDate() - n); return fmtDate(d); };
+
+  function el(tag, cls, text) {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function buildSourceChips() {
+    const counts = {};
+    all.forEach(i => { itemSources(i).forEach(s => { counts[s] = (counts[s] || 0) + 1; }); });
+    const box = $('sourceChips');
+    box.textContent = '';
+    Object.keys(counts).sort().forEach(name => {
+      const label = el('label', 'chip' + (counts[name] === 0 ? ' count-zero' : ''));
+      const input = document.createElement('input');
+      input.type = 'checkbox';
+      input.value = name;
+      input.checked = activeSources.has(name);
+      input.addEventListener('change', () => {
+        if (input.checked) activeSources.add(name); else activeSources.delete(name);
+        render();
+      });
+      label.append(input, document.createTextNode(name + ' (' + counts[name] + ')'));
+      box.append(label);
+    });
+  }
+
+  function visibleItems() {
+    const from = $('dateFrom').value;
+    const to = $('dateTo').value;
+    const q = $('search').value.trim().toLowerCase();
+    return all.filter(i => {
+      if (!itemSources(i).some(s => activeSources.has(s))) return false;
+      const day = i.published_at || '';
+      if (from && day < from) return false;
+      if (to && day > to) return false;
+      if (q) {
+        const hay = [i.title_en, i.summary_en, i.title_zh, i.summary_zh, i.comment_zh, i.source]
+          .join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function makeExtraSources(item) {
+    const extra = Array.isArray(item.additional_sources) ? item.additional_sources : [];
+    const wrap = el('div', 'extra-sources');
+    if (!extra.length) return wrap;
+    const btn = el('button', 'more-links', '另见 ' + extra.length + ' 个同源报道 ▾');
+    btn.type = 'button';
+    const list = el('div', 'more-list');
+    list.hidden = true;
+    extra.forEach(src => {
+      const a = el('a', '', (src.source || '来源') + (src.published_at ? ' · ' + src.published_at : '') + ' ↗');
+      a.href = src.url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.addEventListener('click', e => e.stopPropagation());
+      list.append(a);
+    });
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      list.hidden = !list.hidden;
+      btn.textContent = '另见 ' + extra.length + ' 个同源报道 ' + (list.hidden ? '▾' : '▴');
+    });
+    list.addEventListener('click', e => e.stopPropagation());
+    wrap.append(btn, list);
+    return wrap;
+  }
+
+  function makeFace(item, side) {
+    const face = el('div', 'face ' + side);
+    const top = el('div', 'card-top');
+    top.append(el('span', 'source', item.source), el('span', '', item.published_at || ''));
+    const cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.checked = selected.has(item.id);
+    cb.setAttribute('aria-label', '选择条目：' + (item.title_en || ''));
+    cb.addEventListener('click', e => e.stopPropagation());
+    cb.addEventListener('change', () => {
+      if (cb.checked) selected.add(item.id); else selected.delete(item.id);
+      updateSelection();
+    });
+    top.append(cb);
+    face.append(top);
+
+    if (side === 'front') {
+      face.append(el('h2', '', item.title_en || ''));
+      face.append(el('p', '', item.summary_en || ''));
+      const foot = el('div', 'foot');
+      foot.append(el('span', '', '点击查看中文 →'));
+      const link = el('a', '', '阅读原文 ↗');
+      link.href = item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+      link.addEventListener('click', e => e.stopPropagation());
+      foot.append(link);
+      face.append(foot);
+      face.append(makeExtraSources(item));
+    } else {
+      if (item.title_zh) {
+        face.append(el('h2', '', item.title_zh));
+        face.append(el('p', '', item.summary_zh || ''));
+        if (item.comment_zh) face.append(el('div', 'comment', '点评：' + item.comment_zh));
+      } else {
+        face.append(el('h2', '', '待翻译 / Pending translation'));
+        face.append(el('p', '', item.title_en || ''));
+      }
+      const foot = el('div', 'foot');
+      foot.append(el('span', '', '← 点击返回英文'));
+      const link = el('a', '', '阅读原文 ↗');
+      link.href = item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+      link.addEventListener('click', e => e.stopPropagation());
+      foot.append(link);
+      face.append(foot);
+      face.append(makeExtraSources(item));
+    }
+    return face;
+  }
+
+  function flip(card) {
+    const now = card.classList.toggle('flipped');
+    card.setAttribute('aria-pressed', String(now));
+  }
+
+  function render() {
+    const list = visibleItems();
+    const grid = $('grid');
+    grid.textContent = '';
+    if (!list.length) {
+      grid.append(el('div', 'empty', '没有符合条件的条目 / No matching items'));
+    } else {
+      list.forEach(item => {
+        const card = el('article', 'card');
+        card.tabIndex = 0;
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-pressed', 'false');
+        card.setAttribute('aria-label', '中英切换：' + (item.title_en || ''));
+        const inner = el('div', 'card-inner');
+        inner.append(makeFace(item, 'front'), makeFace(item, 'back'));
+        card.append(inner);
+        card.addEventListener('click', () => flip(card));
+        card.addEventListener('keydown', e => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(card); }
+        });
+        grid.append(card);
+      });
+    }
+    $('meta').textContent = '共 ' + all.length + ' 条 · 当前显示 ' + list.length +
+      ' 条 · 更新于 ' + (window.ITEMS_UPDATED_AT || '').slice(0, 10);
+    updateSelection();
+  }
+
+  function updateSelection() {
+    $('selectionInfo').textContent = '已选 ' + selected.size + ' 条';
+    $('exportMd').disabled = selected.size === 0;
+  }
+
+  function exportMarkdown() {
+    const chosen = all.filter(i => selected.has(i.id))
+      .sort((a, b) => (b.published_at || '').localeCompare(a.published_at || ''));
+    if (!chosen.length) return;
+    const lines = ['# 听力行业资讯选编（' + fmtDate(new Date()) + '）', ''];
+    chosen.forEach((it, idx) => {
+      lines.push('## ' + idx + 1 + '. ' + (it.title_zh || it.title_en || ''));
+      lines.push('- 英文标题: ' + (it.title_en || ''));
+      lines.push('- 内容概要: ' + (it.summary_zh || it.summary_en || ''));
+      lines.push('- 来源: ' + (it.source || ''));
+      lines.push('- 发布日期: ' + (it.published_at || ''));
+      lines.push('- 原文链接: ' + (it.url || ''));
+      if (Array.isArray(it.additional_sources) && it.additional_sources.length) {
+        lines.push('- 同源报道:');
+        it.additional_sources.forEach(s => {
+          lines.push('  - ' + (s.source || '来源') + ': ' + (s.url || ''));
+        });
+      }
+      if (it.comment_zh) lines.push('- 点评: ' + it.comment_zh);
+      lines.push('');
+    });
+    const blob = new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'hearing-digest-' + fmtDate(new Date()) + '.md';
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  $('dateFrom').addEventListener('change', render);
+  $('dateTo').addEventListener('change', render);
+  $('search').addEventListener('input', render);
+  document.querySelectorAll('[data-range]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const r = btn.dataset.range;
+      $('dateFrom').value = r === 'all' ? '' : daysAgo(Number(r));
+      $('dateTo').value = '';
+      render();
+    });
+  });
+  $('toggleSources').addEventListener('click', () => {
+    const names = allSourceNames();
+    if (activeSources.size === names.length) activeSources.clear();
+    else names.forEach(n => activeSources.add(n));
+    buildSourceChips();
+    render();
+  });
+  $('selectVisible').addEventListener('click', () => {
+    visibleItems().forEach(i => selected.add(i.id));
+    render();
+  });
+  $('clearSelection').addEventListener('click', () => { selected.clear(); render(); });
+  $('exportMd').addEventListener('click', exportMarkdown);
+
+  buildSourceChips();
+  render();
+})();
+</script>
+</body>
+</html>

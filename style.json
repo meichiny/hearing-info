@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "note": "翻译与点评的统一约束。术语按中文听力学界通行译法；企业名以用户提供的对照表为准，命中时强制使用，避免漂移。",
+  "glossary": {
+    "hearing aid": "助听器",
+    "over-the-counter hearing aid": "非处方（OTC）助听器",
+    "OTC hearing aid": "非处方（OTC）助听器",
+    "prescription hearing aid": "处方助听器",
+    "self-fitting": "自验配",
+    "cochlear implant": "人工耳蜗",
+    "audiology": "听力学",
+    "audiologist": "听力学家",
+    "hearing care professional": "听力保健专业人员",
+    "hearing loss": "听力损失",
+    "hearing impairment": "听力障碍",
+    "tinnitus": "耳鸣",
+    "speech-in-noise": "噪声下言语识别",
+    "speech recognition": "言语识别率",
+    "speech intelligibility": "言语清晰度",
+    "pure-tone audiometry": "纯音测听",
+    "audiogram": "听力图",
+    "hearing aid fitting": "助听器验配",
+    "inner hair cell": "内毛细胞",
+    "outer hair cell": "外毛细胞",
+    "auditory nerve": "听神经",
+    "cochlear": "耳蜗",
+    "gene therapy": "基因治疗",
+    "clinical trial": "临床试验",
+    "single-arm trial": "单臂试验",
+    "remote microphone": "远程麦克风",
+    "sound processor": "声音处理器",
+    "bimodal": "双模态",
+    "neuromodulation": "神经调控",
+    "deep neural network": "深度神经网络（DNN）",
+    "Auracast": "Auracast 广播音频",
+    "LE Audio": "低功耗蓝牙音频（LE Audio）",
+    "Medicare": "美国联邦医疗保险（Medicare）",
+    "Medicaid": "美国医疗补助（Medicaid）",
+    "FDA": "FDA（美国食品药品监督管理局）",
+    "CMS": "美国医疗保险和医疗补助服务中心（CMS）",
+    "American Academy of Audiology": "美国听力学学会（AAA）",
+    "AAO-HNS": "美国耳鼻咽喉头颈外科学会（AAO-HNS）"
+  },
+  "check_terms": [
+    "hearing aid", "OTC hearing aid", "cochlear implant", "audiology",
+    "audiologist", "hearing loss", "tinnitus", "gene therapy", "clinical trial"
+  ],
+  "companies": {
+    "Sonova": "索诺瓦",
+    "Phonak": "峰力",
+    "Signia": "西嘉",
+    "FlySound": "飞声",
+    "Widex": "唯听",
+    "Amplifon": "安湃声",
+    "GN Hearing": "GN 听力 / 大北听力",
+    "Starkey": "斯达克",
+    "Oticon": "奥迪康",
+    "EUHA": "欧洲国际听力学年会",
+    "MED-EL": "美笛乐",
+    "Cochlear": "科利耳"
+  },
+  "companies_note": "用户确认的权威中英对照，命中时中文标题/概要/点评中必须出现对应中文名（多译名用 / 分隔，任一即可），不得自行音译或意译；媒体与网站名（HearingTracker 等）保留英文。",
+  "company_context_exclusions": {
+    "Cochlear": ["cochlear implant", "cochlear implants", "cochlear duct", "cochlear nerve", "cochlear hair cell"]
+  },
+  "comment_rules": {
+    "structure": "核心事实/变化 + 为什么值得关注，或 + 可直接核验的边界",
+    "length_chars": [20, 45],
+    "tone": "克制、客观；不用感叹号，不堆形容词，不臆断数据",
+    "no_evidence_tags": "不写「厂商自述」「尚缺第三方验证」「样本有限」等套话式证据标注，也不贴证据等级标签",
+    "objectivity_rules": [
+      "限定范围用事实口径：写清主体、数字、时间、适用对象或研究设计，不写「突破/领先/首次/最/彻底」等评价性断言",
+      "原文未提及的结论不补写；判断只落在 title_en 与 summary_en 可核验的信息上",
+      "需要提示边界时直接陈述可核验事实，例如「8 例单臂、26 周随访」「延长至 2027 年底，未涉及助听器覆盖」",
+      "厂商发布、单臂试验、地方政策等性质，通过如实交代主体与范围体现，不另加标签"
+    ],
+    "banned_in_comment": [
+      "厂商自述", "尚缺第三方验证", "样本有限", "仍需长期随访",
+      "地方层面，非新国标", "尚属倡议/提案", "属旧闻回顾",
+      "革命性", "彻底颠覆", "里程碑式", "全面领先", "行业第一", "必将"
+    ]
+  },
+  "output_fields": ["title_zh", "summary_zh", "comment_zh"],
+  "status_when_ready": "ready"
+}

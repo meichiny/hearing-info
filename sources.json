@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "name": "HearingTracker",
+      "feed_url": "https://www.hearingtracker.com/feed.xml",
+      "homepage": "https://www.hearingtracker.com",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "name": "Hearing review",
+      "feed_url": "https://hearingreview.com/feed",
+      "homepage": "https://hearingreview.com",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "name": "Audiology online",
+      "feed_url": "https://audiologyonline.com/releases.rss",
+      "homepage": "https://www.audiologyonline.com",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "name": "Sonova group",
+      "feed_url": "https://www.sonova.com/feed/",
+      "homepage": "https://www.sonova.com",
+      "lang": "en",
+      "enabled": true
+    }
+  ]
+}
