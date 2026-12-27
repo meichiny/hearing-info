@@ -110,6 +110,15 @@
     }
     .face .more-list[hidden] { display: none; }
     .face .more-list a { font-size: 11px; line-height: 1.4; overflow-wrap: anywhere; }
+    .to-top {
+      position: fixed; right: 20px; bottom: 20px; z-index: 50;
+      background: var(--surface); color: var(--text); border: 1px solid var(--border);
+      border-radius: 999px; padding: 8px 14px; font-size: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, .12);
+      opacity: 0; pointer-events: none; transform: translateY(8px);
+      transition: opacity .2s ease, transform .2s ease;
+    }
+    .to-top.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
     .empty { text-align: center; color: var(--muted); padding: 50px 0; }
     @media (prefers-reduced-motion: reduce) { .card-inner { transition: none; } }
   </style>
@@ -140,6 +149,11 @@
       <button id="toggleSources">全选来源</button>
     </div>
     <div class="row">
+      <span class="label">视图</span>
+      <button id="flipAllZh" type="button">当前结果全部看中文</button>
+      <button id="flipAllEn" type="button">当前结果全部返回英文</button>
+    </div>
+    <div class="row">
       <span class="label">导出</span>
       <span class="meta" id="selectionInfo">已选 0 条</span>
       <div class="toolbar-right">
@@ -153,11 +167,14 @@
   <main class="grid" id="grid"></main>
 </div>
 
+<button id="toTop" class="to-top" type="button" aria-label="回到顶部">↑ 回到顶部</button>
+
 <script src="data/items.js"></script>
 <script>
 (function () {
   const all = Array.isArray(window.ITEMS) ? window.ITEMS : [];
   const selected = new Set();
+  const flippedIds = new Set();
   const itemSources = i => (Array.isArray(i.sources) && i.sources.length ? i.sources : [i.source].filter(Boolean));
   const allSourceNames = () => [...new Set(all.flatMap(itemSources))];
   const activeSources = new Set(allSourceNames());
@@ -295,6 +312,9 @@
   function flip(card) {
     const now = card.classList.toggle('flipped');
     card.setAttribute('aria-pressed', String(now));
+    if (card.dataset.id !== undefined) {
+      if (now) flippedIds.add(card.dataset.id); else flippedIds.delete(card.dataset.id);
+    }
   }
 
   function render() {
@@ -306,9 +326,12 @@
     } else {
       list.forEach(item => {
         const card = el('article', 'card');
+        card.dataset.id = item.id;
         card.tabIndex = 0;
         card.setAttribute('role', 'button');
-        card.setAttribute('aria-pressed', 'false');
+        const flipped = flippedIds.has(item.id);
+        if (flipped) card.classList.add('flipped');
+        card.setAttribute('aria-pressed', String(flipped));
         card.setAttribute('aria-label', '中英切换：' + (item.title_en || ''));
         const inner = el('div', 'card-inner');
         inner.append(makeFace(item, 'front'), makeFace(item, 'back'));
@@ -392,6 +415,22 @@
   });
   $('clearSelection').addEventListener('click', () => { selected.clear(); render(); });
   $('exportMd').addEventListener('click', exportMarkdown);
+  $('flipAllZh').addEventListener('click', () => {
+    visibleItems().forEach(i => flippedIds.add(i.id));
+    render();
+  });
+  $('flipAllEn').addEventListener('click', () => {
+    visibleItems().forEach(i => flippedIds.delete(i.id));
+    render();
+  });
+
+  const toTop = $('toTop');
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('visible', window.scrollY > 300);
+  }, { passive: true });
+  toTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
 
   buildSourceChips();
   render();
