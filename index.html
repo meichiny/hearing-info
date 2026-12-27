@@ -71,6 +71,20 @@
     }
     .chip input { margin: 0; accent-color: var(--accent); }
     .chip.count-zero { opacity: .5; }
+    .source-wrap { position: relative; }
+    .source-pop {
+      position: absolute; top: calc(100% + 6px); left: 0; z-index: 30;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .14);
+      padding: 10px 12px; min-width: 240px; max-width: min(360px, 88vw);
+    }
+    .source-pop .chips { flex-direction: column; gap: 6px; }
+    .source-pop .chip { border-radius: 8px; padding: 6px 10px; }
+    .source-pop-foot {
+      display: flex; gap: 8px; margin-top: 10px; padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+    .source-pop-foot button { flex: 1; font-size: 12px; padding: 4px 8px; }
     .toolbar-right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
     .card {
@@ -142,6 +156,7 @@
       .date-row input[type="search"] { grid-column: 1 / -1; }
       .date-row input[type="date"] { width: 100%; min-width: 0; padding: 6px; font-size: 12px; }
       .date-row input[type="search"] { min-width: 0; }
+      .source-pop { position: static; margin-top: 8px; min-width: 0; max-width: none; }
       .toolbar-right { margin-left: 0; width: 100%; flex-wrap: wrap; gap: 8px; }
       .grid { grid-template-columns: 1fr; }
       .to-top { right: 12px; bottom: 12px; }
@@ -175,8 +190,16 @@
     </div>
     <div class="row">
       <span class="label">来源</span>
-      <div class="chips" id="sourceChips"></div>
-      <button id="toggleSources">全选来源</button>
+      <div class="source-wrap">
+        <button id="sourceToggle" type="button" aria-expanded="false" aria-haspopup="true">全部来源</button>
+        <div class="source-pop" id="sourcePop" hidden>
+          <div class="chips" id="sourceChips"></div>
+          <div class="source-pop-foot">
+            <button id="selectAllSources" type="button">全选</button>
+            <button id="clearSources" type="button">清空</button>
+          </div>
+        </div>
+      </div>
     </div>
     <div class="row">
       <span class="label">视图</span>
@@ -228,6 +251,13 @@
     return node;
   }
 
+  function updateSourceSummary() {
+    const total = allSourceNames().length;
+    const n = activeSources.size;
+    $('sourceToggle').textContent = n === total ? '全部来源 (' + total + ')'
+      : n === 0 ? '来源：未选' : '来源：已选 ' + n + ' / ' + total;
+  }
+
   function buildSourceChips() {
     const counts = {};
     all.forEach(i => { itemSources(i).forEach(s => { counts[s] = (counts[s] || 0) + 1; }); });
@@ -241,11 +271,13 @@
       input.checked = activeSources.has(name);
       input.addEventListener('change', () => {
         if (input.checked) activeSources.add(name); else activeSources.delete(name);
+        updateSourceSummary();
         render();
       });
       label.append(input, document.createTextNode(name + ' (' + counts[name] + ')'));
       box.append(label);
     });
+    updateSourceSummary();
   }
 
   function visibleItems() {
@@ -423,7 +455,7 @@
   $('search').addEventListener('input', render);
   $('rangeSelect').addEventListener('change', () => {
     const r = $('rangeSelect').value;
-    if (r === 'custom') { $('dateFrom').focus(); return; }
+    if (r === 'custom') return;
     if (r === 'month' || r === 'lastmonth') {
       const [from, to] = monthRange(r === 'month' ? 0 : -1);
       $('dateFrom').value = from;
@@ -434,10 +466,27 @@
     }
     render();
   });
-  $('toggleSources').addEventListener('click', () => {
-    const names = allSourceNames();
-    if (activeSources.size === names.length) activeSources.clear();
-    else names.forEach(n => activeSources.add(n));
+  const sourcePop = $('sourcePop');
+  const sourceToggle = $('sourceToggle');
+  function closeSourcePop() {
+    sourcePop.hidden = true;
+    sourceToggle.setAttribute('aria-expanded', 'false');
+  }
+  sourceToggle.addEventListener('click', e => {
+    e.stopPropagation();
+    sourcePop.hidden = !sourcePop.hidden;
+    sourceToggle.setAttribute('aria-expanded', String(!sourcePop.hidden));
+  });
+  sourcePop.addEventListener('click', e => e.stopPropagation());
+  document.addEventListener('click', closeSourcePop);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSourcePop(); });
+  $('selectAllSources').addEventListener('click', () => {
+    allSourceNames().forEach(n => activeSources.add(n));
+    buildSourceChips();
+    render();
+  });
+  $('clearSources').addEventListener('click', () => {
+    activeSources.clear();
     buildSourceChips();
     render();
   });
