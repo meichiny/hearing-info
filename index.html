@@ -163,10 +163,10 @@
       background: var(--surface); color: var(--text); border: 1px solid var(--border);
       border-radius: 999px; padding: 8px 14px; font-size: 12px;
       box-shadow: var(--float-shadow); border-color: var(--float-border);
-      opacity: 0; pointer-events: none; transform: translateY(8px);
-      transition: opacity .2s ease, transform .2s ease;
+      opacity: 0; pointer-events: none;
+      transition: opacity .2s ease;
     }
-    .to-top.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+    .to-top.visible { opacity: 1; pointer-events: auto; }
     .empty { text-align: center; color: var(--muted); padding: 50px 0; }
     @media (max-width: 640px) {
       .wrap { padding: 18px 12px 16px; }
@@ -379,6 +379,7 @@
       e.stopPropagation();
       list.hidden = !list.hidden;
       btn.textContent = '另见 ' + extra.length + ' 个同源报道 ' + (list.hidden ? '▾' : '▴');
+      syncCardHeights();
     });
     list.addEventListener('click', e => e.stopPropagation());
     wrap.append(btn, list);
@@ -599,7 +600,12 @@
   });
 
   const toTop = $('toTop');
-  window.addEventListener('resize', syncCardHeights);
+  let lastWidth = window.innerWidth;
+  window.addEventListener('resize', () => {
+    if (window.innerWidth === lastWidth) return;
+    lastWidth = window.innerWidth;
+    syncCardHeights();
+  });
   window.addEventListener('scroll', () => {
     toTop.classList.toggle('visible', window.scrollY > 300);
   }, { passive: true });
