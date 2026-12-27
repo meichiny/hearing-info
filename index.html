@@ -160,9 +160,6 @@
   <section class="panel" aria-label="筛选与导出">
     <div class="row date-row">
       <span class="label">日期</span>
-      <input type="date" id="dateFrom" aria-label="起始日期">
-      <span class="meta">至</span>
-      <input type="date" id="dateTo" aria-label="结束日期">
       <select id="rangeSelect" aria-label="快捷日期范围">
         <option value="all" selected>全部时间</option>
         <option value="month">本月</option>
@@ -171,6 +168,9 @@
         <option value="30">近 30 天</option>
         <option value="custom">自定义</option>
       </select>
+      <input type="date" id="dateFrom" aria-label="起始日期">
+      <span class="meta">至</span>
+      <input type="date" id="dateTo" aria-label="结束日期">
       <input type="search" id="search" placeholder="搜索标题、概要或点评（中英文）" aria-label="搜索">
     </div>
     <div class="row">
@@ -423,7 +423,7 @@
   $('search').addEventListener('input', render);
   $('rangeSelect').addEventListener('change', () => {
     const r = $('rangeSelect').value;
-    if (r === 'custom') return;
+    if (r === 'custom') { $('dateFrom').focus(); return; }
     if (r === 'month' || r === 'lastmonth') {
       const [from, to] = monthRange(r === 'month' ? 0 : -1);
       $('dateFrom').value = from;
