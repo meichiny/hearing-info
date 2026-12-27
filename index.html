@@ -53,9 +53,13 @@
     input[type="date"], input[type="search"], select {
       background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
       border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 13px;
+      height: 34px; line-height: 1.4;
     }
     input[type="search"] { flex: 1; min-width: 180px; }
     select { cursor: pointer; }
+    .date-inputs { display: inline-flex; align-items: center; gap: 10px; }
+    .date-inputs input[type="date"] { width: 142px; flex: none; }
+    .date-inputs .date-cap { display: none; }
     button {
       background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
       border-radius: 8px; padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer;
@@ -147,15 +151,18 @@
       .panel { padding: 14px; }
       .row { gap: 8px; }
       .row + .row { margin-top: 12px; padding-top: 12px; }
-      .label { min-width: 0; }
-      .date-row {
-        display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px;
+      .label { min-width: 40px; }
+      input[type="date"], input[type="search"], select { height: 40px; }
+      .date-row select { flex: 1; min-width: 0; font-size: 16px; }
+      .date-inputs {
+        display: grid; grid-template-columns: auto 1fr; align-items: center;
+        gap: 8px; width: 100%;
       }
-      .date-row .label,
-      .date-row select,
-      .date-row input[type="search"] { grid-column: 1 / -1; }
-      .date-row input[type="date"] { width: 100%; min-width: 0; padding: 6px; font-size: 12px; }
-      .date-row input[type="search"] { min-width: 0; }
+      .date-inputs .date-cap { display: inline; font-size: 12px; color: var(--muted); }
+      .date-inputs .date-sep { display: none; }
+      .date-inputs input[type="date"] { width: 100%; min-width: 0; font-size: 16px; }
+      .search-row input[type="search"] { width: 100%; min-width: 0; font-size: 16px; }
+      .source-wrap > button { font-size: 16px; }
       .source-pop { position: static; margin-top: 8px; min-width: 0; max-width: none; }
       .toolbar-right { margin-left: 0; width: 100%; flex-wrap: wrap; gap: 8px; }
       .grid { grid-template-columns: 1fr; }
@@ -183,9 +190,16 @@
         <option value="30">近 30 天</option>
         <option value="custom">自定义</option>
       </select>
-      <input type="date" id="dateFrom" aria-label="起始日期">
-      <span class="meta">至</span>
-      <input type="date" id="dateTo" aria-label="结束日期">
+      <span class="date-inputs">
+        <span class="date-cap">起始</span>
+        <input type="date" id="dateFrom" aria-label="起始日期">
+        <span class="meta date-sep">至</span>
+        <span class="date-cap">结束</span>
+        <input type="date" id="dateTo" aria-label="结束日期">
+      </span>
+    </div>
+    <div class="row search-row">
+      <span class="label">搜索</span>
       <input type="search" id="search" placeholder="搜索标题、概要或点评（中英文）" aria-label="搜索">
     </div>
     <div class="row">
