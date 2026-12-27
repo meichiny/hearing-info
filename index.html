@@ -108,19 +108,22 @@
     .toolbar-right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
     .card {
-      display: grid; perspective: 1200px; cursor: pointer;
+      perspective: 1200px; cursor: pointer;
       border-radius: var(--radius); outline: none;
-      transition: transform .2s ease;
     }
-    .card:hover { transform: translateY(-2px); }
-    .card:hover .face { border-color: var(--accent); }
+    @media (hover: hover) {
+      .card { transition: transform .2s ease; }
+      .card:hover { transform: translateY(-2px); }
+      .card:hover .face { border-color: var(--accent); }
+    }
     .card:focus-visible .card-inner { box-shadow: 0 0 0 2px var(--accent); }
     .card-inner {
-      display: grid; transform-style: preserve-3d; transition: transform .45s ease;
+      position: relative; width: 100%;
+      transform-style: preserve-3d; transition: transform .45s ease;
     }
     .card.flipped .card-inner { transform: rotateY(180deg); }
     .face {
-      grid-area: 1 / 1; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+      position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
       background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
       padding: 16px 18px; display: flex; flex-direction: column; gap: 8px;
     }
@@ -446,6 +449,17 @@
     }
   }
 
+  function syncCardHeights() {
+    document.querySelectorAll('.card').forEach(card => {
+      const inner = card.querySelector('.card-inner');
+      const front = inner.querySelector('.front');
+      const back = inner.querySelector('.back');
+      inner.style.minHeight = '';
+      const h = Math.max(front.scrollHeight, back.scrollHeight);
+      if (h) inner.style.minHeight = (h + 2) + 'px';
+    });
+  }
+
   function render() {
     const list = visibleItems();
     const grid = $('grid');
@@ -476,6 +490,7 @@
       ' 条 · 更新于 ' + (window.ITEMS_UPDATED_AT || '').slice(0, 10);
     $('flipAllZh').disabled = list.length === 0;
     $('flipAllEn').disabled = list.length === 0;
+    syncCardHeights();
     updateSelection();
   }
 
@@ -574,6 +589,7 @@
   });
 
   const toTop = $('toTop');
+  window.addEventListener('resize', syncCardHeights);
   window.addEventListener('scroll', () => {
     toTop.classList.toggle('visible', window.scrollY > 300);
   }, { passive: true });
