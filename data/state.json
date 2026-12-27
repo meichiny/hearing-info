@@ -1,0 +1,29 @@
+{
+  "feeds": {},
+  "seen": {
+    "https://www.audiology.org/health-care-extenders-and-improvement-act-includes-important-medicare-changes-for-audiologists": {
+      "id": "7f0a1c2b3d4e",
+      "url": "https://www.audiology.org/health-care-extenders-and-improvement-act-includes-important-medicare-changes-for-audiologists",
+      "source": "American Academy of Audiology",
+      "first_seen": "2026-12-27T16:06:00+00:00"
+    },
+    "https://hearingreview.com/inside-hearing/research/next-generation-aav-vector-delivers-hearing-gains-in-dfnb9-gene-therapy-trial": {
+      "id": "a1b2c3d4e5f6",
+      "url": "https://hearingreview.com/inside-hearing/research/next-generation-aav-vector-delivers-hearing-gains-in-dfnb9-gene-therapy-trial",
+      "source": "The Hearing Review",
+      "first_seen": "2026-12-27T16:06:00+00:00"
+    },
+    "https://www.hearingtracker.com/press-releases/flysound-introduces-purehear-2-otc-hearing-aid": {
+      "id": "b2c3d4e5f6a1",
+      "url": "https://www.hearingtracker.com/press-releases/flysound-introduces-purehear-2-otc-hearing-aid",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:06:00+00:00"
+    },
+    "https://hearingreview.com/inside-hearing/industry-news/orecchio-acquires-eargo-lexie-nuheara-and-nura-assets-to-relaunch-as-global-otc-self-fitting-hearing-aid-platform": {
+      "id": "c3d4e5f6a1b2",
+      "url": "https://hearingreview.com/inside-hearing/industry-news/orecchio-acquires-eargo-lexie-nuheara-and-nura-assets-to-relaunch-as-global-otc-self-fitting-hearing-aid-platform",
+      "source": "The Hearing Review",
+      "first_seen": "2026-12-27T16:06:00+00:00"
+    }
+  }
+}
