@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hearing Industry Digest · 听力行业资讯</title>
+  <title>Hearing Industry Info · 听力行业资讯库</title>
   <style>
     :root {
       --bg: #f7f8fa;
@@ -117,7 +117,7 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>Hearing Industry Digest <span>听力行业资讯 · 中英双语</span></h1>
+    <h1>Hearing Industry Info <span>听力行业资讯库</span></h1>
     <div class="meta" id="meta"></div>
   </header>
 
@@ -127,6 +127,8 @@
       <input type="date" id="dateFrom" aria-label="起始日期">
       <span class="meta">至</span>
       <input type="date" id="dateTo" aria-label="结束日期">
+      <button data-range="month">本月</button>
+      <button data-range="lastmonth">上月</button>
       <button data-range="7">近 7 天</button>
       <button data-range="30">近 30 天</button>
       <button data-range="all">全部</button>
@@ -164,6 +166,12 @@
   const pad = n => String(n).padStart(2, '0');
   const fmtDate = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
   const daysAgo = n => { const d = new Date(); d.setDate(d.getDate() - n); return fmtDate(d); };
+  const monthRange = offset => {
+    const now = new Date();
+    const first = new Date(now.getFullYear(), now.getMonth() + offset, 1);
+    const last = new Date(now.getFullYear(), now.getMonth() + offset + 1, 0);
+    return [fmtDate(first), fmtDate(last)];
+  };
 
   function el(tag, cls, text) {
     const node = document.createElement(tag);
@@ -360,8 +368,14 @@
   document.querySelectorAll('[data-range]').forEach(btn => {
     btn.addEventListener('click', () => {
       const r = btn.dataset.range;
-      $('dateFrom').value = r === 'all' ? '' : daysAgo(Number(r));
-      $('dateTo').value = '';
+      if (r === 'month' || r === 'lastmonth') {
+        const [from, to] = monthRange(r === 'month' ? 0 : -1);
+        $('dateFrom').value = from;
+        $('dateTo').value = to;
+      } else {
+        $('dateFrom').value = r === 'all' ? '' : daysAgo(Number(r));
+        $('dateTo').value = '';
+      }
       render();
     });
   });
