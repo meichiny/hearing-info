@@ -441,22 +441,18 @@ window.ITEMS = [
     "comment_zh": "斯达克由 30 年行业资深人士出任首席运营官，职责覆盖制造与供应链。",
     "category": "",
     "acquisition": "rss-mrrss",
-    "status": "ready"
-  },
-  {
-    "id": "89137fe0ccb0",
-    "source": "Audiology online",
-    "published_at": "2026-12-08",
-    "received_at": "2026-12-27T16:59:09+00:00",
-    "url": "https://www.audiologyonline.com/releases/29905-starkey-appoints-industry-veteran-mujo",
-    "title_en": "Starkey Appoints Industry Veteran Mujo Bogaljevic Chief Operations Officer",
-    "summary_en": "Starkey announced the appointment of industry veteran Mujo Bogaljevic has been named Chief Operations Officer.",
-    "title_zh": "斯达克任命行业资深人士 Mujo Bogaljevic 为首席运营官",
-    "summary_zh": "斯达克宣布任命行业资深人士 Mujo Bogaljevic 出任首席运营官。",
-    "comment_zh": "斯达克完成首席运营官任命，由具备行业经验的管理者接手运营。",
-    "category": "",
-    "acquisition": "rss-mrrss",
-    "status": "ready"
+    "status": "ready",
+    "additional_sources": [
+      {
+        "source": "Audiology online",
+        "url": "https://www.audiologyonline.com/releases/29905-starkey-appoints-industry-veteran-mujo",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "sources": [
+      "HearingTracker",
+      "Audiology online"
+    ]
   },
   {
     "id": "dea32bb3c7a3",
