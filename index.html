@@ -50,11 +50,12 @@
     .row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
     .row + .row { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); }
     .label { font-size: 12px; color: var(--muted); min-width: 52px; }
-    input[type="date"], input[type="search"] {
+    input[type="date"], input[type="search"], select {
       background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
       border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 13px;
     }
     input[type="search"] { flex: 1; min-width: 180px; }
+    select { cursor: pointer; }
     button {
       background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
       border-radius: 8px; padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer;
@@ -125,6 +126,26 @@
     }
     .to-top.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
     .empty { text-align: center; color: var(--muted); padding: 50px 0; }
+    @media (max-width: 640px) {
+      .wrap { padding: 18px 12px 60px; }
+      header h1 { font-size: 18px; }
+      header h1 span { display: block; margin-left: 0; font-size: 13px; }
+      .panel { padding: 14px; }
+      .row { gap: 8px; }
+      .row + .row { margin-top: 12px; padding-top: 12px; }
+      .label { min-width: 0; }
+      .date-row {
+        display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px;
+      }
+      .date-row .label,
+      .date-row select,
+      .date-row input[type="search"] { grid-column: 1 / -1; }
+      .date-row input[type="date"] { width: 100%; min-width: 0; padding: 6px; font-size: 12px; }
+      .date-row input[type="search"] { min-width: 0; }
+      .toolbar-right { margin-left: 0; width: 100%; flex-wrap: wrap; gap: 8px; }
+      .grid { grid-template-columns: 1fr; }
+      .to-top { right: 12px; bottom: 12px; }
+    }
     @media (prefers-reduced-motion: reduce) { .card-inner { transition: none; } }
   </style>
 </head>
@@ -137,16 +158,19 @@
   </header>
 
   <section class="panel" aria-label="筛选与导出">
-    <div class="row">
+    <div class="row date-row">
       <span class="label">日期</span>
       <input type="date" id="dateFrom" aria-label="起始日期">
       <span class="meta">至</span>
       <input type="date" id="dateTo" aria-label="结束日期">
-      <button data-range="month">本月</button>
-      <button data-range="lastmonth">上月</button>
-      <button data-range="7">近 7 天</button>
-      <button data-range="30">近 30 天</button>
-      <button data-range="all">全部</button>
+      <select id="rangeSelect" aria-label="快捷日期范围">
+        <option value="all" selected>全部时间</option>
+        <option value="month">本月</option>
+        <option value="lastmonth">上月</option>
+        <option value="7">近 7 天</option>
+        <option value="30">近 30 天</option>
+        <option value="custom">自定义</option>
+      </select>
       <input type="search" id="search" placeholder="搜索标题、概要或点评（中英文）" aria-label="搜索">
     </div>
     <div class="row">
@@ -156,8 +180,8 @@
     </div>
     <div class="row">
       <span class="label">视图</span>
-      <button id="flipAllZh" type="button">当前结果全部看中文</button>
-      <button id="flipAllEn" type="button">当前结果全部返回英文</button>
+      <button id="flipAllZh" type="button">查看中文</button>
+      <button id="flipAllEn" type="button">返回英文</button>
     </div>
     <div class="row" id="exportRow" hidden>
       <span class="label">导出</span>
@@ -394,22 +418,21 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
-  $('dateFrom').addEventListener('change', render);
-  $('dateTo').addEventListener('change', render);
+  $('dateFrom').addEventListener('change', () => { $('rangeSelect').value = 'custom'; render(); });
+  $('dateTo').addEventListener('change', () => { $('rangeSelect').value = 'custom'; render(); });
   $('search').addEventListener('input', render);
-  document.querySelectorAll('[data-range]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const r = btn.dataset.range;
-      if (r === 'month' || r === 'lastmonth') {
-        const [from, to] = monthRange(r === 'month' ? 0 : -1);
-        $('dateFrom').value = from;
-        $('dateTo').value = to;
-      } else {
-        $('dateFrom').value = r === 'all' ? '' : daysAgo(Number(r));
-        $('dateTo').value = '';
-      }
-      render();
-    });
+  $('rangeSelect').addEventListener('change', () => {
+    const r = $('rangeSelect').value;
+    if (r === 'custom') return;
+    if (r === 'month' || r === 'lastmonth') {
+      const [from, to] = monthRange(r === 'month' ? 0 : -1);
+      $('dateFrom').value = from;
+      $('dateTo').value = to;
+    } else {
+      $('dateFrom').value = r === 'all' ? '' : daysAgo(Number(r));
+      $('dateTo').value = '';
+    }
+    render();
   });
   $('toggleSources').addEventListener('click', () => {
     const names = allSourceNames();
