@@ -450,13 +450,27 @@
   }
 
   function syncCardHeights() {
-    document.querySelectorAll('.card').forEach(card => {
-      const inner = card.querySelector('.card-inner');
-      const front = inner.querySelector('.front');
-      const back = inner.querySelector('.back');
-      inner.style.minHeight = '';
-      const h = Math.max(front.scrollHeight, back.scrollHeight);
-      if (h) inner.style.minHeight = (h + 2) + 'px';
+    const cards = [...document.querySelectorAll('.card')];
+    cards.forEach(card => { card.querySelector('.card-inner').style.minHeight = ''; });
+    const rows = [];
+    cards.map(card => ({ card, top: card.getBoundingClientRect().top }))
+      .sort((a, b) => a.top - b.top)
+      .forEach(entry => {
+        const last = rows[rows.length - 1];
+        if (last && Math.abs(entry.top - last.top) <= 4) last.cards.push(entry.card);
+        else rows.push({ top: entry.top, cards: [entry.card] });
+      });
+    rows.forEach(row => {
+      const group = row.cards;
+      const h = Math.max(...group.map(card => {
+        const inner = card.querySelector('.card-inner');
+        return Math.max(inner.querySelector('.front').scrollHeight,
+          inner.querySelector('.back').scrollHeight);
+      }));
+      if (!h) return;
+      group.forEach(card => {
+        card.querySelector('.card-inner').style.minHeight = (h + 2) + 'px';
+      });
     });
   }
 
