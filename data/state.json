@@ -1,29 +1,247 @@
 {
-  "feeds": {},
+  "feeds": {
+    "mrrss": {
+      "api": "http://localhost:1234/api",
+      "status": "ok",
+      "feeds": 7,
+      "articles_scanned": 119,
+      "last_checked": "2026-12-27T16:59:09+00:00"
+    }
+  },
   "seen": {
-    "https://www.audiology.org/health-care-extenders-and-improvement-act-includes-important-medicare-changes-for-audiologists": {
-      "id": "7f0a1c2b3d4e",
-      "url": "https://www.audiology.org/health-care-extenders-and-improvement-act-includes-important-medicare-changes-for-audiologists",
-      "source": "American Academy of Audiology",
-      "first_seen": "2026-12-27T16:06:00+00:00"
+    "https://hearingreview.com/inside-hearing/industry-news/audiology-roundtable-looking-back-at-2026-and-forward-to-2027": {
+      "id": "72c1216a53c6",
+      "url": "https://hearingreview.com/inside-hearing/industry-news/audiology-roundtable-looking-back-at-2026-and-forward-to-2027",
+      "source": "Hearing review-industry news",
+      "first_seen": "2026-12-27T16:59:09+00:00"
     },
-    "https://hearingreview.com/inside-hearing/research/next-generation-aav-vector-delivers-hearing-gains-in-dfnb9-gene-therapy-trial": {
-      "id": "a1b2c3d4e5f6",
-      "url": "https://hearingreview.com/inside-hearing/research/next-generation-aav-vector-delivers-hearing-gains-in-dfnb9-gene-therapy-trial",
-      "source": "The Hearing Review",
-      "first_seen": "2026-12-27T16:06:00+00:00"
+    "https://hearingreview.com/inside-hearing/legislation/congress-passes-health-care-extenders-and-improvement-act-bringing-medicare-relief-to-audiologists": {
+      "id": "fa72b98d75ca",
+      "url": "https://hearingreview.com/inside-hearing/legislation/congress-passes-health-care-extenders-and-improvement-act-bringing-medicare-relief-to-audiologists",
+      "source": "Hearing review",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/inside-hearing/research/cilcare-expands-saphir-clinical-study-to-monaco-with-new-investigation-site": {
+      "id": "ed4750097144",
+      "url": "https://hearingreview.com/inside-hearing/research/cilcare-expands-saphir-clinical-study-to-monaco-with-new-investigation-site",
+      "source": "Hearing review-industry news",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/inside-hearing/people/wsa-names-nicolai-fischer-as-chief-marketing-officer": {
+      "id": "0adf5211c18d",
+      "url": "https://hearingreview.com/inside-hearing/people/wsa-names-nicolai-fischer-as-chief-marketing-officer",
+      "source": "Hearing review-industry news",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/inside-hearing/legislation/congress-passes-share-act-clearing-federal-hurdle-for-audiology-interstate-compact": {
+      "id": "c48fb3134a6b",
+      "url": "https://hearingreview.com/inside-hearing/legislation/congress-passes-share-act-clearing-federal-hurdle-for-audiology-interstate-compact",
+      "source": "Hearing review-regulation",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.audiologyonline.com/releases/29926-audiology-ethics-practical-guide": {
+      "id": "49ac0d4d51f0",
+      "url": "https://www.audiologyonline.com/releases/29926-audiology-ethics-practical-guide",
+      "source": "Audiology online",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/inside-hearing/industry-news/starkey-employees-donate-more-than-250-toys-in-support-of-minnesota-families": {
+      "id": "6789786153e6",
+      "url": "https://hearingreview.com/inside-hearing/industry-news/starkey-employees-donate-more-than-250-toys-in-support-of-minnesota-families",
+      "source": "Hearing review-industry news",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/hearing-products/hearing-aids/otc/audien-hearing-partners-with-usaging": {
+      "id": "c3785b124ed8",
+      "url": "https://hearingreview.com/hearing-products/hearing-aids/otc/audien-hearing-partners-with-usaging",
+      "source": "Hearing review",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/hearing-products/amplification/assistive-devices/clearcast-introduces-ai-powered-listening-aids-designed-to-isolate-human-speech": {
+      "id": "3f5e9cc8d1bb",
+      "url": "https://hearingreview.com/hearing-products/amplification/assistive-devices/clearcast-introduces-ai-powered-listening-aids-designed-to-isolate-human-speech",
+      "source": "Hearing review",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/inside-hearing/research/study-explores-how-altitude-and-ear-canal-temperature-influence-hearing-aid-acoustics": {
+      "id": "feb811d1dd5e",
+      "url": "https://hearingreview.com/inside-hearing/research/study-explores-how-altitude-and-ear-canal-temperature-influence-hearing-aid-acoustics",
+      "source": "Hearing review",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/hearing-products/hearing-aids/starkey-and-med-el-expand-dualsync-partnership-to-android-users": {
+      "id": "842ed7010807",
+      "url": "https://hearingreview.com/hearing-products/hearing-aids/starkey-and-med-el-expand-dualsync-partnership-to-android-users",
+      "source": "Hearing review-industry news",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/inside-hearing/industry-news/amplifon-earns-historic-brand-of-national-interest-designation-in-italy": {
+      "id": "417a870ef7b1",
+      "url": "https://hearingreview.com/inside-hearing/industry-news/amplifon-earns-historic-brand-of-national-interest-designation-in-italy",
+      "source": "Hearing review-industry news",
+      "first_seen": "2026-12-27T16:59:09+00:00"
     },
     "https://www.hearingtracker.com/press-releases/flysound-introduces-purehear-2-otc-hearing-aid": {
-      "id": "b2c3d4e5f6a1",
+      "id": "9fa4756b0815",
       "url": "https://www.hearingtracker.com/press-releases/flysound-introduces-purehear-2-otc-hearing-aid",
       "source": "HearingTracker",
-      "first_seen": "2026-12-27T16:06:00+00:00"
+      "first_seen": "2026-12-27T16:59:09+00:00"
     },
-    "https://hearingreview.com/inside-hearing/industry-news/orecchio-acquires-eargo-lexie-nuheara-and-nura-assets-to-relaunch-as-global-otc-self-fitting-hearing-aid-platform": {
-      "id": "c3d4e5f6a1b2",
-      "url": "https://hearingreview.com/inside-hearing/industry-news/orecchio-acquires-eargo-lexie-nuheara-and-nura-assets-to-relaunch-as-global-otc-self-fitting-hearing-aid-platform",
-      "source": "The Hearing Review",
-      "first_seen": "2026-12-27T16:06:00+00:00"
+    "https://www.audiologyonline.com/releases/29924-starkey-employees-donate-more-than": {
+      "id": "735911a5b305",
+      "url": "https://www.audiologyonline.com/releases/29924-starkey-employees-donate-more-than",
+      "source": "Audiology online",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.audiologyonline.com/releases/29925-starkey-and-med-el-expand": {
+      "id": "6d45ad5b6da4",
+      "url": "https://www.audiologyonline.com/releases/29925-starkey-and-med-el-expand",
+      "source": "Audiology online",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.hearingtracker.com/press-releases/starkey-and-med-el-expand-dualsync-partnership-to-include-bimodal-android-users": {
+      "id": "8ca09667f4ec",
+      "url": "https://www.hearingtracker.com/press-releases/starkey-and-med-el-expand-dualsync-partnership-to-include-bimodal-android-users",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.hearingtracker.com/pro-news/nicolai-fischer-appointed-wsa-chief-marketing-officer": {
+      "id": "5e6f77320342",
+      "url": "https://www.hearingtracker.com/pro-news/nicolai-fischer-appointed-wsa-chief-marketing-officer",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.hearingtracker.com/press-releases/starkey-employees-donate-more-than-250-toys-to-bring-holiday-cheer-to-minnesota-families": {
+      "id": "7297da982467",
+      "url": "https://www.hearingtracker.com/press-releases/starkey-employees-donate-more-than-250-toys-to-bring-holiday-cheer-to-minnesota-families",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/inside-hearing/industry-news/phonak-government-services-sponsors-322-veterans-wreaths-through-wreaths-across-america": {
+      "id": "565e9b3c6f75",
+      "url": "https://hearingreview.com/inside-hearing/industry-news/phonak-government-services-sponsors-322-veterans-wreaths-through-wreaths-across-america",
+      "source": "Hearing review-industry news",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.hearingtracker.com/news/the-future-of-silent-speech-how-might-it-change-hearing-aids-and-smart-glasses": {
+      "id": "623fb861fbd8",
+      "url": "https://www.hearingtracker.com/news/the-future-of-silent-speech-how-might-it-change-hearing-aids-and-smart-glasses",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.hearingtracker.com/press-releases/hearusa-wins-gold-for-most-customer-friendly-company-in-2026-best-in-biz-awards": {
+      "id": "7568480659b8",
+      "url": "https://www.hearingtracker.com/press-releases/hearusa-wins-gold-for-most-customer-friendly-company-in-2026-best-in-biz-awards",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.hearingtracker.com/news/eargo-and-lexie-hearing-aids-are-back-along-with-nuheara-under-new-owner-orecchio": {
+      "id": "50212b9bbcd4",
+      "url": "https://www.hearingtracker.com/news/eargo-and-lexie-hearing-aids-are-back-along-with-nuheara-under-new-owner-orecchio",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.hearingtracker.com/press-releases/phonak-government-services-sponsors-322-veterans-wreaths-via-wreaths-across-america": {
+      "id": "64c290aa2416",
+      "url": "https://www.hearingtracker.com/press-releases/phonak-government-services-sponsors-322-veterans-wreaths-via-wreaths-across-america",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/inside-hearing/industry-news/hearusa-earns-gold-for-most-customer-friendly-company-of-the-year-at-2026-best-in-biz-awards": {
+      "id": "ec3fc4d4aece",
+      "url": "https://hearingreview.com/inside-hearing/industry-news/hearusa-earns-gold-for-most-customer-friendly-company-of-the-year-at-2026-best-in-biz-awards",
+      "source": "Hearing review-industry news",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.audiologyonline.com/releases/29919-phonak-government-services-sponsors-322": {
+      "id": "68dd4229d3b9",
+      "url": "https://www.audiologyonline.com/releases/29919-phonak-government-services-sponsors-322",
+      "source": "Audiology online",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.audiologyonline.com/releases/29915-oticon-medical-year-meaningful-milestones": {
+      "id": "049787ce0c1b",
+      "url": "https://www.audiologyonline.com/releases/29915-oticon-medical-year-meaningful-milestones",
+      "source": "Audiology online",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/hearing-products/hearing-aids/otc/orecchio-acquires-eargo-lexie-nuheara-and-nura-assets-to-relaunch-as-global-otc-self-fitting-hearing-aid-platform": {
+      "id": "54130f773d33",
+      "url": "https://hearingreview.com/hearing-products/hearing-aids/otc/orecchio-acquires-eargo-lexie-nuheara-and-nura-assets-to-relaunch-as-global-otc-self-fitting-hearing-aid-platform",
+      "source": "Hearing review-industry news",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.audiologyonline.com/releases/29911-inventis-academia-insights-introducing-2027": {
+      "id": "71d7a0d7bfce",
+      "url": "https://www.audiologyonline.com/releases/29911-inventis-academia-insights-introducing-2027",
+      "source": "Audiology online",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.hearingtracker.com/press-releases/starkey-cto-dr-achin-bhowmik-elected-fellow-of-the-national-academy-of-inventors": {
+      "id": "6b862dd3df7a",
+      "url": "https://www.hearingtracker.com/press-releases/starkey-cto-dr-achin-bhowmik-elected-fellow-of-the-national-academy-of-inventors",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.audiologyonline.com/releases/29910-starkey-cto-dr-achin-bhowmik": {
+      "id": "8b14737bb23b",
+      "url": "https://www.audiologyonline.com/releases/29910-starkey-cto-dr-achin-bhowmik",
+      "source": "Audiology online",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.hearingtracker.com/press-releases/serenity-medical-gets-fda-go-ahead-for-pulsatile-tinnitus-trial": {
+      "id": "115a71e08ba7",
+      "url": "https://www.hearingtracker.com/press-releases/serenity-medical-gets-fda-go-ahead-for-pulsatile-tinnitus-trial",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.audiologyonline.com/releases/29906-med-el-launches-new-design": {
+      "id": "769251d7eb91",
+      "url": "https://www.audiologyonline.com/releases/29906-med-el-launches-new-design",
+      "source": "Audiology online",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.hearingtracker.com/pro-news/mujo-bogaljevic-appointed-chief-operations-officer-at-starkey": {
+      "id": "1699dbaf7994",
+      "url": "https://www.hearingtracker.com/pro-news/mujo-bogaljevic-appointed-chief-operations-officer-at-starkey",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.audiologyonline.com/releases/29905-starkey-appoints-industry-veteran-mujo": {
+      "id": "89137fe0ccb0",
+      "url": "https://www.audiologyonline.com/releases/29905-starkey-appoints-industry-veteran-mujo",
+      "source": "Audiology online",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.hearingtracker.com/press-releases/oticon-s-2026-focus-on-people-awards": {
+      "id": "dea32bb3c7a3",
+      "url": "https://www.hearingtracker.com/press-releases/oticon-s-2026-focus-on-people-awards",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.audiologyonline.com/releases/29903-oticon-s-2026-focus-on": {
+      "id": "b15b16b647e1",
+      "url": "https://www.audiologyonline.com/releases/29903-oticon-s-2026-focus-on",
+      "source": "Audiology online",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.audiologyonline.com/releases/29902-american-academy-audiology-opens-registration": {
+      "id": "6f46c86ac6bf",
+      "url": "https://www.audiologyonline.com/releases/29902-american-academy-audiology-opens-registration",
+      "source": "Audiology online",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/inside-hearing/events/registration-opens-for-aaa-2027-annual-convention-in-st-louis": {
+      "id": "25038e9a1416",
+      "url": "https://hearingreview.com/inside-hearing/events/registration-opens-for-aaa-2027-annual-convention-in-st-louis",
+      "source": "Hearing review-events",
+      "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://www.hearingtracker.com/news/what-s-it-like-to-wear-phonak-eon-hearing-aids-a-real-user-perspective": {
+      "id": "9f9fc4676903",
+      "url": "https://www.hearingtracker.com/news/what-s-it-like-to-wear-phonak-eon-hearing-aids-a-real-user-perspective",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-27T16:59:09+00:00"
     }
   }
 }
