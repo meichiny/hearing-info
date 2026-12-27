@@ -14,18 +14,26 @@
       --border: #dde2ea;
       --accent: #1a63c9;
       --accent-soft: #eaf1fc;
+      --on-accent: #ffffff;
       --radius: 12px;
+      --pop-shadow: 0 8px 24px rgba(0, 0, 0, .14);
+      --float-shadow: 0 4px 14px rgba(0, 0, 0, .12);
+      --float-border: var(--border);
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #14181f;
         --surface: #1d232c;
-        --surface-2: #262e39;
+        --surface-2: #2b3441;
         --text: #e8edf4;
         --muted: #9aa7b8;
         --border: #323c49;
         --accent: #6aa4ff;
         --accent-soft: #22324a;
+        --on-accent: #0d1624;
+        --pop-shadow: 0 10px 28px rgba(0, 0, 0, .45);
+        --float-shadow: 0 4px 16px rgba(0, 0, 0, .4);
+        --float-border: rgba(255, 255, 255, .14);
       }
     }
     * { box-sizing: border-box; }
@@ -72,9 +80,9 @@
       background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
       border-radius: 8px; padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer;
     }
-    button:hover { border-color: var(--accent); }
-    button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-    button.primary:disabled { opacity: .45; cursor: not-allowed; }
+    button:hover:not(:disabled) { border-color: var(--accent); }
+    button:disabled { opacity: .45; cursor: not-allowed; }
+    button.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; }
     .chip {
       display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px;
@@ -87,7 +95,7 @@
     .source-pop {
       position: absolute; top: calc(100% + 6px); left: 0; z-index: 30;
       background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, .14);
+      box-shadow: var(--pop-shadow);
       padding: 10px 12px; min-width: 240px; max-width: min(360px, 88vw);
     }
     .source-pop .chips { flex-direction: column; gap: 6px; }
@@ -100,29 +108,35 @@
     .toolbar-right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
     .card {
-      perspective: 1200px; min-height: 290px; cursor: pointer;
+      display: grid; perspective: 1200px; cursor: pointer;
       border-radius: var(--radius); outline: none;
+      transition: transform .2s ease;
     }
+    .card:hover { transform: translateY(-2px); }
+    .card:hover .face { border-color: var(--accent); }
     .card:focus-visible .card-inner { box-shadow: 0 0 0 2px var(--accent); }
     .card-inner {
-      position: relative; width: 100%; height: 100%; min-height: 290px;
-      transform-style: preserve-3d; transition: transform .45s ease;
+      display: grid; transform-style: preserve-3d; transition: transform .45s ease;
     }
     .card.flipped .card-inner { transform: rotateY(180deg); }
     .face {
-      position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+      grid-area: 1 / 1; backface-visibility: hidden; -webkit-backface-visibility: hidden;
       background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
       padding: 16px 18px; display: flex; flex-direction: column; gap: 8px;
     }
     .face.back { transform: rotateY(180deg); }
-    .card-top { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+    .card-top { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); flex-wrap: wrap; }
     .source {
       font-weight: 600; color: var(--accent); background: var(--accent-soft);
       padding: 2px 8px; border-radius: 6px;
     }
+    .lang-tag {
+      font-size: 10px; color: var(--accent); border: 1px solid var(--accent);
+      border-radius: 4px; padding: 0 5px; line-height: 1.5;
+    }
     .card-top input[type="checkbox"] { margin-left: auto; width: 15px; height: 15px; accent-color: var(--accent); cursor: pointer; }
     .face h2 { font-size: 15px; line-height: 1.45; font-weight: 600; margin: 2px 0 0; }
-    .face p { margin: 0; font-size: 13px; color: var(--muted); overflow: hidden; }
+    .face p { margin: 0; font-size: 13px; color: var(--muted); }
     .face .comment {
       margin-top: auto; padding: 10px 12px; border-left: 3px solid var(--accent);
       background: var(--surface-2); border-radius: 0 8px 8px 0; color: var(--text); font-size: 13px;
@@ -146,7 +160,7 @@
       position: fixed; right: 20px; bottom: 20px; z-index: 50;
       background: var(--surface); color: var(--text); border: 1px solid var(--border);
       border-radius: 999px; padding: 8px 14px; font-size: 12px;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, .12);
+      box-shadow: var(--float-shadow); border-color: var(--float-border);
       opacity: 0; pointer-events: none; transform: translateY(8px);
       transition: opacity .2s ease, transform .2s ease;
     }
@@ -180,7 +194,13 @@
       .grid { grid-template-columns: 1fr; }
       .to-top { right: 12px; bottom: 12px; }
     }
-    @media (prefers-reduced-motion: reduce) { .card-inner { transition: none; } }
+    @media (prefers-reduced-motion: reduce) {
+      .card-inner, .card, .to-top { transition: none; }
+      .card:hover { transform: none; }
+      .card-inner { transform: none !important; }
+      .card.flipped .front { display: none; }
+      .card:not(.flipped) .back { display: none; }
+    }
   </style>
 </head>
 <body>
@@ -259,7 +279,16 @@
 <script>
 (function () {
   const all = Array.isArray(window.ITEMS) ? window.ITEMS : [];
-  const selected = new Set();
+  const SEL_KEY = 'hii_selected_ids';
+  let selected;
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(SEL_KEY) || '[]');
+    const valid = new Set(all.map(i => i.id));
+    selected = new Set(Array.isArray(saved) ? saved.filter(id => valid.has(id)) : []);
+  } catch (_) { selected = new Set(); }
+  function persistSelection() {
+    try { sessionStorage.setItem(SEL_KEY, JSON.stringify([...selected])); } catch (_) {}
+  }
   const flippedIds = new Set();
   const staffMode = new URLSearchParams(location.search).get('staff') === '1';
   const itemSources = i => (Array.isArray(i.sources) && i.sources.length ? i.sources : [i.source].filter(Boolean));
@@ -361,6 +390,7 @@
     const face = el('div', 'face ' + side);
     const top = el('div', 'card-top');
     top.append(el('span', 'source', item.source), el('span', '', item.published_at || ''));
+    if (side === 'back') top.append(el('span', 'lang-tag', '中文'));
     if (staffMode) {
       const cb = document.createElement('input');
       cb.type = 'checkbox';
@@ -369,6 +399,7 @@
       cb.addEventListener('click', e => e.stopPropagation());
       cb.addEventListener('change', () => {
         if (cb.checked) selected.add(item.id); else selected.delete(item.id);
+        persistSelection();
         updateSelection();
       });
       top.append(cb);
@@ -443,6 +474,8 @@
     }
     $('meta').textContent = '共 ' + all.length + ' 条 · 当前显示 ' + list.length +
       ' 条 · 更新于 ' + (window.ITEMS_UPDATED_AT || '').slice(0, 10);
+    $('flipAllZh').disabled = list.length === 0;
+    $('flipAllEn').disabled = list.length === 0;
     updateSelection();
   }
 
@@ -476,7 +509,8 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'hearing-digest-' + fmtDate(new Date()) + '.md';
+    const now = new Date();
+    a.download = 'hearing-digest-' + fmtDate(now) + '-' + pad(now.getHours()) + pad(now.getMinutes()) + '.md';
     document.body.append(a);
     a.click();
     a.remove();
@@ -525,9 +559,10 @@
   });
   $('selectVisible').addEventListener('click', () => {
     visibleItems().forEach(i => selected.add(i.id));
+    persistSelection();
     render();
   });
-  $('clearSelection').addEventListener('click', () => { selected.clear(); render(); });
+  $('clearSelection').addEventListener('click', () => { selected.clear(); persistSelection(); render(); });
   $('exportMd').addEventListener('click', exportMarkdown);
   $('flipAllZh').addEventListener('click', () => {
     visibleItems().forEach(i => flippedIds.add(i.id));
