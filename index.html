@@ -272,6 +272,11 @@
 <script src="data/items.js"></script>
 <script>
 (function () {
+  if (new URLSearchParams(location.search).has('staff')) {
+    const u = new URL(location.href);
+    u.searchParams.delete('staff');
+    history.replaceState(null, '', u.pathname + (u.search || '') + u.hash);
+  }
   const all = Array.isArray(window.ITEMS) ? window.ITEMS : [];
   const SEL_KEY = 'hii_selected_ids';
   let selected;
