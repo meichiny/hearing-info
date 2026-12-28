@@ -446,9 +446,19 @@
     }
   }
 
+  function naturalFaceHeight(face) {
+    const prevHeight = face.style.height;
+    const prevBottom = face.style.bottom;
+    face.style.height = 'auto';
+    face.style.bottom = 'auto';
+    const h = face.scrollHeight;
+    face.style.height = prevHeight;
+    face.style.bottom = prevBottom;
+    return h;
+  }
+
   function syncCardHeights() {
     const cards = [...document.querySelectorAll('.card')];
-    cards.forEach(card => { card.querySelector('.card-inner').style.minHeight = ''; });
     const rows = [];
     cards.map(card => ({ card, top: card.getBoundingClientRect().top }))
       .sort((a, b) => a.top - b.top)
@@ -459,10 +469,10 @@
       });
     rows.forEach(row => {
       const group = row.cards;
-      const h = Math.max(...group.map(card => {
+      const h = Math.max(...group.flatMap(card => {
         const inner = card.querySelector('.card-inner');
-        return Math.max(inner.querySelector('.front').scrollHeight,
-          inner.querySelector('.back').scrollHeight);
+        return [naturalFaceHeight(inner.querySelector('.front')),
+          naturalFaceHeight(inner.querySelector('.back'))];
       }));
       if (!h) return;
       group.forEach(card => {
