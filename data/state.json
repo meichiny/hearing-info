@@ -3,9 +3,9 @@
     "mrrss": {
       "api": "http://localhost:1234/api",
       "status": "ok",
-      "feeds": 7,
-      "articles_scanned": 119,
-      "last_checked": "2026-12-27T16:59:09+00:00"
+      "feeds": 11,
+      "articles_scanned": 296,
+      "last_checked": "2026-12-29T11:37:46+00:00"
     }
   },
   "seen": {
@@ -242,6 +242,60 @@
       "url": "https://www.hearingtracker.com/news/what-s-it-like-to-wear-phonak-eon-hearing-aids-a-real-user-perspective",
       "source": "HearingTracker",
       "first_seen": "2026-12-27T16:59:09+00:00"
+    },
+    "https://hearingreview.com/hearing-products/amplification/assistive-devices/innocaption-launches-live-app-bringing-real-time-ai-captions-to-in-person-conversations": {
+      "id": "3b8998d07c17",
+      "url": "https://hearingreview.com/hearing-products/amplification/assistive-devices/innocaption-launches-live-app-bringing-real-time-ai-captions-to-in-person-conversations",
+      "source": "Hearing review",
+      "first_seen": "2026-12-29T11:37:46+00:00"
+    },
+    "https://www.audiologyonline.com/releases/29927-president-trump-signs-ihs-veterans": {
+      "id": "4e19006efba3",
+      "url": "https://www.audiologyonline.com/releases/29927-president-trump-signs-ihs-veterans",
+      "source": "Audiology online",
+      "first_seen": "2026-12-29T11:37:46+00:00"
+    },
+    "https://www.wsa.com/press-release/nicolai-fischer-appointed-wsa-chief-marketing-officer": {
+      "id": "e1cf99ab1a72",
+      "url": "https://www.wsa.com/press-release/nicolai-fischer-appointed-wsa-chief-marketing-officer",
+      "source": "Wsa",
+      "first_seen": "2026-12-29T11:37:46+00:00"
+    },
+    "https://www.starkey.com/press/press-releases/starkey-cto-dr-achin-bhowmik-elected-fellow-of-the-national": {
+      "id": "db3e9c0b963f",
+      "url": "https://www.starkey.com/press/press-releases/starkey-cto-dr-achin-bhowmik-elected-fellow-of-the-national",
+      "source": "Starkey",
+      "first_seen": "2026-12-29T11:37:46+00:00"
+    },
+    "https://www.starkey.com/press/press-releases/starkey-appoints-industry-veteran-mujo-bogaljevic-chief-operations-officer": {
+      "id": "8e7dfcd03c62",
+      "url": "https://www.starkey.com/press/press-releases/starkey-appoints-industry-veteran-mujo-bogaljevic-chief-operations-officer",
+      "source": "Starkey",
+      "first_seen": "2026-12-29T11:37:46+00:00"
+    },
+    "https://blog.medel.pro/surgical/5-most-frequently-viewed-surgical-videos": {
+      "id": "fd994b1c7a89",
+      "url": "https://blog.medel.pro/surgical/5-most-frequently-viewed-surgical-videos",
+      "source": "Medel ",
+      "first_seen": "2026-12-29T11:37:46+00:00"
+    },
+    "https://www.wsa.com/press-release/wsa-opens-wonderful-sound-lab-in-singapore-to-bring-asias-everyday-soundscapes-into-hearing-research": {
+      "id": "d4687c539a4e",
+      "url": "https://www.wsa.com/press-release/wsa-opens-wonderful-sound-lab-in-singapore-to-bring-asias-everyday-soundscapes-into-hearing-research",
+      "source": "Wsa",
+      "first_seen": "2026-12-29T11:37:46+00:00"
+    },
+    "https://www.hearingtracker.com/news/lenire-summit-sets-out-next-phase-of-tinnitus-careand-practice-growth": {
+      "id": "4bcc67e0000b",
+      "url": "https://www.hearingtracker.com/news/lenire-summit-sets-out-next-phase-of-tinnitus-careand-practice-growth",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-29T11:37:46+00:00"
+    },
+    "https://www.hearingtracker.com/news/amplifon-completes-gn-hearing-acquisition-creating-globally-integrated-hearing-aid-retailer-manufacturer": {
+      "id": "e3c4e27b46b8",
+      "url": "https://www.hearingtracker.com/news/amplifon-completes-gn-hearing-acquisition-creating-globally-integrated-hearing-aid-retailer-manufacturer",
+      "source": "HearingTracker",
+      "first_seen": "2026-12-29T11:37:46+00:00"
     }
   }
 }

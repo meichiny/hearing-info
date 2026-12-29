@@ -1,5 +1,35 @@
 window.ITEMS = [
   {
+    "id": "3b8998d07c17",
+    "source": "Hearing review",
+    "published_at": "2026-12-28",
+    "received_at": "2026-12-29T11:37:46+00:00",
+    "url": "https://hearingreview.com/hearing-products/amplification/assistive-devices/innocaption-launches-live-app-bringing-real-time-ai-captions-to-in-person-conversations",
+    "title_en": "InnoCaption Launches Live App Bringing Real-Time AI Captions to In-Person Conversations",
+    "summary_en": "InnoCaption has expanded its accessibility ecosystem with the launch of InnoCaption Live, a free mobile app that delivers real-time AI captions for face-to-face conversations in more than 50 languages. The new tool equips deaf and hard-of-hearing patients with ambient communication support for everyday interactions, offering audiologists an additional no-cost assistive technology recommendation.",
+    "title_zh": "InnoCaption 推出 Live 应用，为面对面交谈提供实时 AI 字幕",
+    "summary_zh": "InnoCaption 通过推出 InnoCaption Live 扩展其无障碍生态：这是一款免费移动应用，可为面对面交谈提供 50 多种语言的实时 AI 字幕。该工具为聋人和听障患者提供日常交流的环境沟通支持，也为听力学家新增一项零成本的辅助技术推荐选项。",
+    "comment_zh": "免费应用覆盖 50 多种语言的面对面实时字幕，为听力学家增加一项可推荐的辅助工具。",
+    "category": "",
+    "acquisition": "rss-mrrss",
+    "status": "ready"
+  },
+  {
+    "id": "4e19006efba3",
+    "source": "Audiology online",
+    "published_at": "2026-12-28",
+    "received_at": "2026-12-29T11:37:46+00:00",
+    "url": "https://www.audiologyonline.com/releases/29927-president-trump-signs-ihs-veterans",
+    "title_en": "President Trump Signs IHS Veterans’ Language into Law",
+    "summary_en": "The International Hearing Society (IHS) announced the enactment of H.R. 9327, as amended, the Major Richard Star Take Care of America’s Veterans Act, which includes language rooted in a proposal by IHS to integrate Hearing Aid Specialists into the Department of Veterans Affairs (VA) Community Care Program.",
+    "title_zh": "特朗普总统签署法案，IHS 退伍军人条款正式入法",
+    "summary_zh": "国际听力协会（IHS）宣布，经修订的 H.R. 9327《Major Richard Star 美国退伍军人关爱法案》正式颁布，其中包含源自 IHS 提案的条款，将助听器专家纳入美国退伍军人事务部（VA）社区护理计划。",
+    "comment_zh": "法案纳入 IHS 提案条款，把助听器专家纳入 VA 社区护理计划，为退伍军人服务增加提供方。",
+    "category": "",
+    "acquisition": "rss-mrrss",
+    "status": "ready"
+  },
+  {
     "id": "72c1216a53c6",
     "source": "Hearing review-industry news",
     "published_at": "2026-12-23",
@@ -200,11 +230,17 @@ window.ITEMS = [
         "source": "Hearing review-industry news",
         "url": "https://hearingreview.com/inside-hearing/people/wsa-names-nicolai-fischer-as-chief-marketing-officer",
         "published_at": "2026-12-23"
+      },
+      {
+        "source": "Wsa",
+        "url": "https://www.wsa.com/press-release/nicolai-fischer-appointed-wsa-chief-marketing-officer",
+        "published_at": "2026-12-18"
       }
     ],
     "sources": [
       "HearingTracker",
-      "Hearing review-industry news"
+      "Hearing review-industry news",
+      "Wsa"
     ]
   },
   {
@@ -391,11 +427,17 @@ window.ITEMS = [
         "source": "Audiology online",
         "url": "https://www.audiologyonline.com/releases/29910-starkey-cto-dr-achin-bhowmik",
         "published_at": "2026-12-10"
+      },
+      {
+        "source": "Starkey",
+        "url": "https://www.starkey.com/press/press-releases/starkey-cto-dr-achin-bhowmik-elected-fellow-of-the-national",
+        "published_at": "2026-12-10"
       }
     ],
     "sources": [
       "HearingTracker",
-      "Audiology online"
+      "Audiology online",
+      "Starkey"
     ]
   },
   {
@@ -447,12 +489,33 @@ window.ITEMS = [
         "source": "Audiology online",
         "url": "https://www.audiologyonline.com/releases/29905-starkey-appoints-industry-veteran-mujo",
         "published_at": "2026-12-08"
+      },
+      {
+        "source": "Starkey",
+        "url": "https://www.starkey.com/press/press-releases/starkey-appoints-industry-veteran-mujo-bogaljevic-chief-operations-officer",
+        "published_at": "2026-12-08"
       }
     ],
     "sources": [
       "HearingTracker",
-      "Audiology online"
+      "Audiology online",
+      "Starkey"
     ]
+  },
+  {
+    "id": "fd994b1c7a89",
+    "source": "Medel ",
+    "published_at": "2026-12-04",
+    "received_at": "2026-12-29T11:37:46+00:00",
+    "url": "https://blog.medel.pro/surgical/5-most-frequently-viewed-surgical-videos",
+    "title_en": "The 5 Most Frequently Viewed Surgical Videos",
+    "summary_en": "The post The 5 Most Frequently Viewed Surgical Videos appeared first on MED-EL Professionals Blog .",
+    "title_zh": "最常被观看的 5 个手术视频",
+    "summary_zh": "本文《最常被观看的 5 个手术视频》最初发表于美笛乐专业人士博客（MED-EL Professionals Blog）。",
+    "comment_zh": "美笛乐专业人士博客刊出观看次数最多的 5 个手术视频条目，内容面向专业读者。",
+    "category": "",
+    "acquisition": "rss-mrrss",
+    "status": "ready"
   },
   {
     "id": "dea32bb3c7a3",
@@ -507,6 +570,21 @@ window.ITEMS = [
     ]
   },
   {
+    "id": "d4687c539a4e",
+    "source": "Wsa",
+    "published_at": "2026-12-02",
+    "received_at": "2026-12-29T11:37:46+00:00",
+    "url": "https://www.wsa.com/press-release/wsa-opens-wonderful-sound-lab-in-singapore-to-bring-asias-everyday-soundscapes-into-hearing-research",
+    "title_en": "WSA opens Wonderful Sound Lab in Singapore to bring Asia’s everyday soundscapes into hearing research",
+    "summary_en": "New acoustic facility recreates real-world listening environments across Asia, supporting hearing research and technology for the region’s tonal languages and busy everyday settings SINGAPORE, 2 December 2026 – WSA , a leading hearing healthcare group, today opened its Wonderful Sound Lab in Singapore. The advanced acoustic facility can capture and recreate everyday soundscapes from across Asia, such as a busy hawker centre, a crowded MRT platform or a packed shopping mall. It also lets WSA researchers study the tonal nuances of many Asian languages and how hearing aids can best preserve these",
+    "title_zh": "WSA 在新加坡开设 Wonderful Sound Lab，将亚洲日常声景引入听力研究",
+    "summary_zh": "新声学设施可重现亚洲各地真实聆听环境，支持面向该地区声调语言与繁忙日常场景的听力研究与技术开发。新加坡，2026 年 12 月 2 日——领先听力保健集团 WSA 今日在新加坡开设 Wonderful Sound Lab。该先进声学设施能够采集并重现亚洲各地日常声景，例如繁忙的小贩中心、拥挤的地铁站台或人潮密集的购物中心，还可让 WSA 研究人员研究众多亚洲语言的声调细微差别，以及助听器如何最好地保留这些特征。",
+    "comment_zh": "WSA 新加坡声学设施可重现小贩中心、地铁站台等亚洲声景，服务于声调语言与助听器研究。",
+    "category": "",
+    "acquisition": "rss-mrrss",
+    "status": "ready"
+  },
+  {
     "id": "9f9fc4676903",
     "source": "HearingTracker",
     "published_at": "2026-12-02",
@@ -520,6 +598,36 @@ window.ITEMS = [
     "category": "",
     "acquisition": "rss-mrrss",
     "status": "ready"
+  },
+  {
+    "id": "4bcc67e0000b",
+    "source": "HearingTracker",
+    "published_at": "2026-11-30",
+    "received_at": "2026-12-29T11:37:46+00:00",
+    "url": "https://www.hearingtracker.com/news/lenire-summit-sets-out-next-phase-of-tinnitus-careand-practice-growth",
+    "title_en": "Lenire Summit Sets Out Next Phase of Tinnitus Care—and Practice Growth",
+    "summary_en": "Neuromod’s Lenire Summit explores tinnitus treatment, clinical best practices, and new data on opportunities for audiologists to grow their practices.",
+    "title_zh": "Lenire 峰会展望耳鸣治疗下一阶段与诊所业务增长",
+    "summary_zh": "Neuromod 的 Lenire 峰会探讨耳鸣治疗、临床最佳实践，以及有助于听力学家拓展诊所业务机会的新数据。",
+    "comment_zh": "Lenire 峰会聚焦耳鸣治疗与临床实践，并讨论听力学家拓展诊所业务的机会。",
+    "category": "",
+    "acquisition": "rss-mrrss",
+    "status": "ready"
+  },
+  {
+    "id": "e3c4e27b46b8",
+    "source": "HearingTracker",
+    "published_at": "2026-11-30",
+    "received_at": "2026-12-29T11:37:46+00:00",
+    "url": "https://www.hearingtracker.com/news/amplifon-completes-gn-hearing-acquisition-creating-globally-integrated-hearing-aid-retailer-manufacturer",
+    "title_en": "Amplifon Completes GN Hearing Acquisition, Creating Globally Integrated Hearing Aid Retailer-Manufacturer",
+    "summary_en": "Amplifon completes its acquisition of GN Hearing, bringing Miracle-Ear, ReSound, and Beltone under one owner. Here’s what it means for audiologists and patients.",
+    "title_zh": "安湃声完成对 GN 听力的收购，构建全球一体化的助听器零售与制造体系",
+    "summary_zh": "安湃声完成对 GN 听力的收购，将 Miracle-Ear、ReSound 与 Beltone 纳入同一所有者旗下。以下为其对听力学家和患者的影响。",
+    "comment_zh": "安湃声完成收购 GN 听力，将 Miracle-Ear、ReSound 与 Beltone 收归旗下。",
+    "category": "",
+    "acquisition": "rss-mrrss",
+    "status": "ready"
   }
 ];
-window.ITEMS_UPDATED_AT = "2026-12-27T16:59:09+00:00";
+window.ITEMS_UPDATED_AT = "2026-12-29T11:37:46+00:00";
