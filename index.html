@@ -99,10 +99,11 @@
     }
     .source-pop[hidden] { display: none; }
     .source-pop .chips {
-      flex-direction: column; gap: 6px;
-      min-height: 0; overflow-y: auto; overscroll-behavior: contain;
+      flex-direction: column; flex-wrap: nowrap; gap: 6px;
+      min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain;
       padding-right: 4px; scrollbar-width: thin;
     }
+    .source-pop .chip { flex: 0 0 auto; }
     .source-pop .chip { border-radius: 8px; padding: 6px 10px; }
     .source-pop-foot {
       flex: 0 0 auto;
