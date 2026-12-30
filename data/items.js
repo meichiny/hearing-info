@@ -1,5 +1,20 @@
 window.ITEMS = [
   {
+    "id": "8ca534b8ef6d",
+    "source": "Hearing review",
+    "published_at": "2026-12-29",
+    "received_at": "2026-12-30T04:18:55+00:00",
+    "url": "https://hearingreview.com/hearing-products/testing-equipment/audiometric-screening-equipment-market-projected-to-reach-3-1-billion-by-2034",
+    "title_en": "Audiometric Screening Equipment Market Projected to Reach $3.1 Billion by 2034",
+    "summary_en": "A new report from The Insight Partners projects the global audiometric screening equipment market will reach $3.1 billion by 2034, driven by expanding newborn programs, portable OAE and ABR technologies, and rising demand for digital workflows.",
+    "title_zh": "听力筛查设备市场预计 2034 年达三十一亿美元",
+    "summary_zh": "The Insight Partners 的新报告预测，受新生儿筛查项目扩大、便携式 OAE 与 ABR 技术普及以及数字工作流需求上升推动，全球听力筛查设备市场到 2034 年将达到三十一亿美元。",
+    "comment_zh": "报告预计 2034 年全球听力筛查设备市场达三十一亿美元，增长受新生儿筛查与便携技术推动。",
+    "category": "",
+    "acquisition": "rss-mrrss",
+    "status": "ready"
+  },
+  {
     "id": "3b8998d07c17",
     "source": "Hearing review",
     "published_at": "2026-12-28",
@@ -19,7 +34,7 @@ window.ITEMS = [
     "source": "Audiology online",
     "published_at": "2026-12-28",
     "received_at": "2026-12-29T11:37:46+00:00",
-    "url": "https://www.audiologyonline.com/releases/29927-president-trump-signs-ihs-veterans",
+    "url": "https://www.audiologyonline.com/releases/president-trump-signs-ihs-veterans-29927",
     "title_en": "President Trump Signs IHS Veterans’ Language into Law",
     "summary_en": "The International Hearing Society (IHS) announced the enactment of H.R. 9327, as amended, the Major Richard Star Take Care of America’s Veterans Act, which includes language rooted in a proposal by IHS to integrate Hearing Aid Specialists into the Department of Veterans Affairs (VA) Community Care Program.",
     "title_zh": "特朗普总统签署法案，IHS 退伍军人条款正式入法",
@@ -94,7 +109,7 @@ window.ITEMS = [
     "source": "Audiology online",
     "published_at": "2026-12-23",
     "received_at": "2026-12-27T16:59:09+00:00",
-    "url": "https://www.audiologyonline.com/releases/29926-audiology-ethics-practical-guide",
+    "url": "https://www.audiologyonline.com/releases/audiology-ethics-practical-guide-29926",
     "title_en": "Audiology Ethics: A Practical Guide for Analysis, Strategy, and Change",
     "summary_en": "Plural Publishing announces the release of a new textbook, Audiology Ethics: A Practical Guide for Analysis, Strategy, and Change, an engaging resource that challenges readers to move beyond compliance and toward a deeper understanding of professional integrity, moral reasoning, and patient-centered care.",
     "title_zh": "《听力学伦理：分析、策略与变革实践指南》新书发布",
@@ -201,7 +216,7 @@ window.ITEMS = [
       },
       {
         "source": "Audiology online",
-        "url": "https://www.audiologyonline.com/releases/29925-starkey-and-med-el-expand",
+        "url": "https://www.audiologyonline.com/releases/starkey-and-med-el-expand-29925",
         "published_at": "2026-12-18"
       }
     ],
@@ -265,7 +280,7 @@ window.ITEMS = [
       },
       {
         "source": "Audiology online",
-        "url": "https://www.audiologyonline.com/releases/29924-starkey-employees-donate-more-than",
+        "url": "https://www.audiologyonline.com/releases/starkey-employees-donate-more-than-29924",
         "published_at": "2026-12-18"
       }
     ],
@@ -286,6 +301,21 @@ window.ITEMS = [
     "title_zh": "无声语音：如果助听器能「读唇」会怎样？",
     "summary_zh": "眼镜上的摄像头能否帮助助听器在嘈杂餐厅中分辨朋友的声音？文章梳理了研究者迄今的尝试。",
     "comment_zh": "文章梳理借助眼镜摄像头辅助助听器在噪声中辨音的研究尝试。",
+    "category": "",
+    "acquisition": "rss-mrrss",
+    "status": "ready"
+  },
+  {
+    "id": "d5f8fc6550e3",
+    "source": "Amplifon",
+    "published_at": "2026-12-16",
+    "received_at": "2026-12-30T04:18:55+00:00",
+    "url": "https://corporate.amplifon.com/en/investors/press-releases/c-pr-stock-grant-assingment-16-12-2026",
+    "title_en": "New stock grant assignment to support the integration of the Hearing Technology & Wholesale business",
+    "summary_en": "339,504 target shares relating to the 2026-2028 cycle of the long-term incentive plan (LTI), to ensure continuity in the long-term incentive mechanisms for the beneficiaries of the Hearing Technology & Wholesale Division who joined from the recently acquired business, and their alignment with the objectives of the new Group; 722,170 shares relating to the Amplifon Extraordinary Award (AEA) loyalty plan, aimed at the retention of key resources within the integration process. Information regarding the beneficiaries and the number of shares respectively assigned will be reported in the table prep",
+    "title_zh": "安湃声授予新股票，支持听力技术与批发业务整合",
+    "summary_zh": "与 2026-2028 周期长期激励计划（LTI）相关的 339504 股目标股份，用于确保从近期收购业务加入听力技术与批发部门的受益人长期激励机制延续，并与新集团的目标保持一致；另有与安湃声特别奖励（AEA）忠诚计划相关的 722170 股，旨在整合过程中留住关键人才。受益人及各自获授股份数量的信息将在下表中列示。",
+    "comment_zh": "安湃声授出 339504 股目标股份与 722170 股特别奖励，用于整合过程中的关键人才留任。",
     "category": "",
     "acquisition": "rss-mrrss",
     "status": "ready"
@@ -353,7 +383,7 @@ window.ITEMS = [
       },
       {
         "source": "Audiology online",
-        "url": "https://www.audiologyonline.com/releases/29919-phonak-government-services-sponsors-322",
+        "url": "https://www.audiologyonline.com/releases/phonak-government-services-sponsors-322-29919",
         "published_at": "2026-12-16"
       }
     ],
@@ -368,12 +398,27 @@ window.ITEMS = [
     "source": "Audiology online",
     "published_at": "2026-12-16",
     "received_at": "2026-12-27T16:59:09+00:00",
-    "url": "https://www.audiologyonline.com/releases/29915-oticon-medical-year-meaningful-milestones",
+    "url": "https://www.audiologyonline.com/releases/oticon-medical-year-meaningful-milestones-29915",
     "title_en": "Oticon Medical: A Year of Meaningful Milestones",
     "summary_en": "As 2026 comes to a close, Oticon Medical reflects on a year of meaningful milestones, continued innovation, and exciting progress in bone conduction solutions.",
     "title_zh": "奥迪康医疗：回顾这一年重要进展",
     "summary_zh": "2026 年临近尾声，奥迪康医疗回顾本年度在骨传导解决方案上的重要进展与持续创新。",
     "comment_zh": "奥迪康医疗年度回顾聚焦骨传导解决方案，延续该细分方向的产品布局。",
+    "category": "",
+    "acquisition": "rss-mrrss",
+    "status": "ready"
+  },
+  {
+    "id": "8bee277ff9cf",
+    "source": "Amplifon",
+    "published_at": "2026-12-15",
+    "received_at": "2026-12-30T04:18:55+00:00",
+    "url": "https://corporate.amplifon.com/en/investors/press-releases/c-pr-information-document-art-71-15-12-2026",
+    "title_en": "Publication of the Information Document relating to the acquisition of the Hearing business from GN, prepared on a voluntary basis pursuant to Article 71 of the regulation adopted by CONSOB Resolution No. 11971 of 14 May 1999",
+    "summary_en": "With regard to such document, it should be noted that, Amplifon exercised the right to derogate from the obligation to publish an information document in relation to the acquisitions and disposals referred to in Article 71 of CONSOB Regulation No. 11971 of 14 May 1999 (Issuers’ Regulation). Nonetheless, in view of the significance of the above-mentioned transaction, Amplifon deemed it appropriate, by publishing the information document, to provide shareholders and the market with adequate disclosure regarding the acquisition, consistently with the requirements of Scheme 3 of Annex 3B to the Is",
+    "title_zh": "安湃声发布收购 GN 听力业务的《信息文件》",
+    "summary_zh": "关于该文件需说明的是，安湃声已行使权利，豁免就 1999 年 5 月 14 日 CONSOB 第 11971 号决议（《发行人条例》）第 71 条所指的收购与处置事项发布信息文件。尽管如此，鉴于上述交易的重要性，安湃声认为宜通过发布信息文件，按照附件 3B 第 3 号方案的要求，向股东与市场充分披露本次收购相关信息。",
+    "comment_zh": "安湃声就收购 GN 听力业务自愿发布信息文件，供股东与市场了解交易细节。",
     "category": "",
     "acquisition": "rss-mrrss",
     "status": "ready"
@@ -398,7 +443,7 @@ window.ITEMS = [
     "source": "Audiology online",
     "published_at": "2026-12-14",
     "received_at": "2026-12-27T16:59:09+00:00",
-    "url": "https://www.audiologyonline.com/releases/29911-inventis-academia-insights-introducing-2027",
+    "url": "https://www.audiologyonline.com/releases/inventis-academia-insights-introducing-2027-29911",
     "title_en": "INVENTIS ACADEMIA INSIGHTS, Introducing the 2027 Program",
     "summary_en": "Building on the international participation and engagement that characterised its 2026 programme, Inventis Academia announces its webinar series for the first half of 2027.",
     "title_zh": "INVENTIS ACADEMIA INSIGHTS 发布 2027 年课程计划",
@@ -425,7 +470,7 @@ window.ITEMS = [
     "additional_sources": [
       {
         "source": "Audiology online",
-        "url": "https://www.audiologyonline.com/releases/29910-starkey-cto-dr-achin-bhowmik",
+        "url": "https://www.audiologyonline.com/releases/starkey-cto-dr-achin-bhowmik-29910",
         "published_at": "2026-12-10"
       },
       {
@@ -439,6 +484,21 @@ window.ITEMS = [
       "Audiology online",
       "Starkey"
     ]
+  },
+  {
+    "id": "141d13e1781c",
+    "source": "Cochlear",
+    "published_at": "2026-12-09",
+    "received_at": "2026-12-30T04:18:55+00:00",
+    "url": "https://www.cochlear.com/au/en/corporate/media/media-releases/media-releases/2026/one-million-ears",
+    "title_en": "One million ears, countless moments: celebrating the people Cochlear has helped to hear",
+    "summary_en": "Cochlear’s hearing implants have now helped one million ears to hear, through cochlear and acoustic hearing implants, since the company’s first commercial implant in 1982 Recipients, families, clinicians and researchers around the world are being celebrated, as Cochlear looks ahead to helping many more people hear Together, they represent countless moments of connection with loved ones, learning, work, and the everyday sounds of life To celebrate, Cochlear is inviting recipients and their families to share the moments that have mattered to them Sydney, Australia – 9 December 2026: In December",
+    "title_zh": "一百万只耳朵，无数瞬间：科利耳庆祝已帮助听见声音的人们",
+    "summary_zh": "自 1982 年首款商用植入体问世以来，科利耳的听力植入体已通过耳蜗与声学植入体帮助一百万只耳朵听见声音。全球植入者、家属、临床医生与研究人员共同庆祝，科利耳也展望帮助更多人听见声音。他们共同代表着与亲人、学习、工作和日常生活声音相连的无数瞬间。为庆祝这一时刻，科利耳邀请植入者及其家人分享对他们意义重大的瞬间。澳大利亚悉尼，2026 年 12 月 9 日。",
+    "comment_zh": "科利耳表示，其听力植入体自 1982 年首款商用产品以来已帮助一百万只耳朵听见声音。",
+    "category": "",
+    "acquisition": "rss-mrrss",
+    "status": "ready"
   },
   {
     "id": "115a71e08ba7",
@@ -460,7 +520,7 @@ window.ITEMS = [
     "source": "Audiology online",
     "published_at": "2026-12-09",
     "received_at": "2026-12-27T16:59:09+00:00",
-    "url": "https://www.audiologyonline.com/releases/29906-med-el-launches-new-design",
+    "url": "https://www.audiologyonline.com/releases/med-el-launches-new-design-29906",
     "title_en": "MED-EL Launches New Design Covers Inspired by Its Global Community",
     "summary_en": "Recognizing the importance of personalization, MED-EL has unveiled a refreshed collection of Design Covers, giving users new ways to make their audio processors uniquely their own while celebrating creativity, individuality, and personal style.",
     "title_zh": "美笛乐推出由全球用户社群启发的新款设计外壳",
@@ -487,7 +547,7 @@ window.ITEMS = [
     "additional_sources": [
       {
         "source": "Audiology online",
-        "url": "https://www.audiologyonline.com/releases/29905-starkey-appoints-industry-veteran-mujo",
+        "url": "https://www.audiologyonline.com/releases/starkey-appoints-industry-veteran-mujo-29905",
         "published_at": "2026-12-08"
       },
       {
@@ -501,6 +561,21 @@ window.ITEMS = [
       "Audiology online",
       "Starkey"
     ]
+  },
+  {
+    "id": "b4e1982f7af7",
+    "source": "ENT Audiology News",
+    "published_at": "2026-12-07",
+    "received_at": "2026-12-30T04:18:55+00:00",
+    "url": "https://www.entandaudiologynews.com/industry-news/post/interacoustics-advances-vestibular-diagnostics-with-visualeyes-33",
+    "title_en": "Interacoustics advances vestibular diagnostics with VisualEyes™ 3.3",
+    "summary_en": "Interacoustics is excited to announce the release of VisualEyes 3.3, continuing the company’s commitment to improving vestibular assessment through clinically focused software development. Since launching VisualEyes 3.0, Interacoustics has refined its system to enhance workflow efficiency, test integration, data review, and user experience. Today, VisualEyes brings VNG, vHIT, rotational chair testing, calorics, and VORTEQ™ applications together in one platform. VisualEyes 3.3 builds on this foundation with: New fvHIT features for faster testing and analysis Expanded rotational chair data and a",
+    "title_zh": "Interacoustics 以 VisualEyes™ 3.3 推进前庭诊断",
+    "summary_zh": "Interacoustics 宣布发布 VisualEyes 3.3，延续公司通过临床导向软件开发改进前庭评估的承诺。自 VisualEyes 3.0 推出以来，Interacoustics 持续优化系统，以提升工作流效率、测试整合、数据审阅与用户体验。如今，VisualEyes 将 VNG、vHIT、转椅测试、冷热试验与 VORTEQ™ 应用整合到同一平台。VisualEyes 3.3 在此基础上新增加快测试与分析的 fvHIT 新功能，以及扩展的转椅数据。",
+    "comment_zh": "Interacoustics 发布 VisualEyes 3.3，整合多项前庭测试并改进工作流。",
+    "category": "",
+    "acquisition": "rss-mrrss",
+    "status": "ready"
   },
   {
     "id": "fd994b1c7a89",
@@ -534,7 +609,7 @@ window.ITEMS = [
     "additional_sources": [
       {
         "source": "Audiology online",
-        "url": "https://www.audiologyonline.com/releases/29903-oticon-s-2026-focus-on",
+        "url": "https://www.audiologyonline.com/releases/oticon-s-2026-focus-on-29903",
         "published_at": "2026-12-03"
       }
     ],
@@ -560,7 +635,7 @@ window.ITEMS = [
     "additional_sources": [
       {
         "source": "Audiology online",
-        "url": "https://www.audiologyonline.com/releases/29902-american-academy-audiology-opens-registration",
+        "url": "https://www.audiologyonline.com/releases/american-academy-audiology-opens-registration-29902",
         "published_at": "2026-12-03"
       }
     ],
@@ -600,6 +675,21 @@ window.ITEMS = [
     "status": "ready"
   },
   {
+    "id": "ad1bd91f15fb",
+    "source": "Amplifon",
+    "published_at": "2026-11-30",
+    "received_at": "2026-12-30T04:18:55+00:00",
+    "url": "https://corporate.amplifon.com/en/investors/press-releases/c-pr-change-share-capital-30-11-2026",
+    "title_en": "Notice of change in share capital. Filing of certification pursuant to article 2444 of the italian civil code",
+    "summary_en": "The Capital Increase was implemented through the issuance of n. 56,000,000 newly issued ordinary shares of Amplifon S.p.A., fully subscribed and simultaneously paid up by GN Store Nord A/S . It is also noted that the certification of the execution of the Capital Increase pursuant to Article 2444 of the Italian Civil Code was filed today with the competent Companies’ Register, together with the updated Articles of Association of Amplifon S.p.A., reflecting the new amount of the share capital and the number of shares, which was made available to the public at the Company’s registered office, on",
+    "title_zh": "股本变更公告：依《意大利民法典》第 2444 条提交认证",
+    "summary_zh": "本次增资通过发行五千六百万股安湃声（Amplifon S.p.A.）新普通股实施，全部由 GN Store Nord A/S 认购并同步缴足。另需说明，根据《意大利民法典》第 2444 条出具的增资执行认证已于今日提交主管公司登记机关，同时提交反映新股本金额与股份数量的安湃声最新公司章程；相关文件已在公司注册地址向公众提供。",
+    "comment_zh": "安湃声增资发行五千六百万股新股，由 GN Store Nord 全额认购并完成股本变更登记。",
+    "category": "",
+    "acquisition": "rss-mrrss",
+    "status": "ready"
+  },
+  {
     "id": "4bcc67e0000b",
     "source": "HearingTracker",
     "published_at": "2026-11-30",
@@ -627,7 +717,24 @@ window.ITEMS = [
     "comment_zh": "安湃声完成收购 GN 听力，将 Miracle-Ear、ReSound 与 Beltone 收归旗下。",
     "category": "",
     "acquisition": "rss-mrrss",
-    "status": "ready"
+    "status": "ready",
+    "additional_sources": [
+      {
+        "source": "Amplifon",
+        "url": "https://corporate.amplifon.com/en/investors/press-releases/f-pr-closing-gn-hering-acquisition-30-11-2026",
+        "published_at": "2026-11-30"
+      },
+      {
+        "source": "GN Group",
+        "url": "https://www.gn.com/Newsroom/News/2026/November/GN-completes-the-sale-of-Hearing",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "sources": [
+      "HearingTracker",
+      "Amplifon",
+      "GN Group"
+    ]
   }
 ];
-window.ITEMS_UPDATED_AT = "2026-12-29T11:37:46+00:00";
+window.ITEMS_UPDATED_AT = "2026-12-30T04:18:55+00:00";

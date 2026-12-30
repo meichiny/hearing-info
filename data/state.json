@@ -3,9 +3,9 @@
     "mrrss": {
       "api": "http://localhost:1234/api",
       "status": "ok",
-      "feeds": 11,
-      "articles_scanned": 296,
-      "last_checked": "2026-12-29T11:37:46+00:00"
+      "feeds": 16,
+      "articles_scanned": 489,
+      "last_checked": "2026-12-30T04:18:55+00:00"
     }
   },
   "seen": {
@@ -41,7 +41,7 @@
     },
     "https://www.audiologyonline.com/releases/29926-audiology-ethics-practical-guide": {
       "id": "49ac0d4d51f0",
-      "url": "https://www.audiologyonline.com/releases/29926-audiology-ethics-practical-guide",
+      "url": "https://www.audiologyonline.com/releases/audiology-ethics-practical-guide-29926",
       "source": "Audiology online",
       "first_seen": "2026-12-27T16:59:09+00:00"
     },
@@ -161,7 +161,7 @@
     },
     "https://www.audiologyonline.com/releases/29915-oticon-medical-year-meaningful-milestones": {
       "id": "049787ce0c1b",
-      "url": "https://www.audiologyonline.com/releases/29915-oticon-medical-year-meaningful-milestones",
+      "url": "https://www.audiologyonline.com/releases/oticon-medical-year-meaningful-milestones-29915",
       "source": "Audiology online",
       "first_seen": "2026-12-27T16:59:09+00:00"
     },
@@ -173,7 +173,7 @@
     },
     "https://www.audiologyonline.com/releases/29911-inventis-academia-insights-introducing-2027": {
       "id": "71d7a0d7bfce",
-      "url": "https://www.audiologyonline.com/releases/29911-inventis-academia-insights-introducing-2027",
+      "url": "https://www.audiologyonline.com/releases/inventis-academia-insights-introducing-2027-29911",
       "source": "Audiology online",
       "first_seen": "2026-12-27T16:59:09+00:00"
     },
@@ -197,7 +197,7 @@
     },
     "https://www.audiologyonline.com/releases/29906-med-el-launches-new-design": {
       "id": "769251d7eb91",
-      "url": "https://www.audiologyonline.com/releases/29906-med-el-launches-new-design",
+      "url": "https://www.audiologyonline.com/releases/med-el-launches-new-design-29906",
       "source": "Audiology online",
       "first_seen": "2026-12-27T16:59:09+00:00"
     },
@@ -251,7 +251,7 @@
     },
     "https://www.audiologyonline.com/releases/29927-president-trump-signs-ihs-veterans": {
       "id": "4e19006efba3",
-      "url": "https://www.audiologyonline.com/releases/29927-president-trump-signs-ihs-veterans",
+      "url": "https://www.audiologyonline.com/releases/president-trump-signs-ihs-veterans-29927",
       "source": "Audiology online",
       "first_seen": "2026-12-29T11:37:46+00:00"
     },
@@ -296,6 +296,133 @@
       "url": "https://www.hearingtracker.com/news/amplifon-completes-gn-hearing-acquisition-creating-globally-integrated-hearing-aid-retailer-manufacturer",
       "source": "HearingTracker",
       "first_seen": "2026-12-29T11:37:46+00:00"
+    },
+    "https://www.audiologyonline.com/releases/president-trump-signs-ihs-veterans-29927": {
+      "id": "4e19006efba3",
+      "url": "https://www.audiologyonline.com/releases/president-trump-signs-ihs-veterans-29927",
+      "source": "Audiology online",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.audiologyonline.com/releases/audiology-ethics-practical-guide-29926": {
+      "id": "49ac0d4d51f0",
+      "url": "https://www.audiologyonline.com/releases/audiology-ethics-practical-guide-29926",
+      "source": "Audiology online",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.audiologyonline.com/releases/starkey-employees-donate-more-than-29924": {
+      "id": "7297da982467",
+      "url": "https://www.audiologyonline.com/releases/starkey-employees-donate-more-than-29924",
+      "source": "Audiology online",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.audiologyonline.com/releases/starkey-and-med-el-expand-29925": {
+      "id": "8ca09667f4ec",
+      "url": "https://www.audiologyonline.com/releases/starkey-and-med-el-expand-29925",
+      "source": "Audiology online",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.audiologyonline.com/releases/oticon-medical-year-meaningful-milestones-29915": {
+      "id": "049787ce0c1b",
+      "url": "https://www.audiologyonline.com/releases/oticon-medical-year-meaningful-milestones-29915",
+      "source": "Audiology online",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.audiologyonline.com/releases/inventis-academia-insights-introducing-2027-29911": {
+      "id": "71d7a0d7bfce",
+      "url": "https://www.audiologyonline.com/releases/inventis-academia-insights-introducing-2027-29911",
+      "source": "Audiology online",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.audiologyonline.com/releases/med-el-launches-new-design-29906": {
+      "id": "769251d7eb91",
+      "url": "https://www.audiologyonline.com/releases/med-el-launches-new-design-29906",
+      "source": "Audiology online",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.audiologyonline.com/releases/oticon-s-2026-focus-on-29903": {
+      "id": "dea32bb3c7a3",
+      "url": "https://www.audiologyonline.com/releases/oticon-s-2026-focus-on-29903",
+      "source": "Audiology online",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.demant.com/about/latest-news/row-5-oticon-my-music": {
+      "id": "8f3fdbc44028",
+      "url": "https://www.demant.com/about/latest-news/row-5-oticon-my-music",
+      "source": "Demant",
+      "first_seen": "2026-12-30T04:18:55+00:00",
+      "excluded": true
+    },
+    "https://hearingreview.com/hearing-products/testing-equipment/audiometric-screening-equipment-market-projected-to-reach-3-1-billion-by-2034": {
+      "id": "8ca534b8ef6d",
+      "url": "https://hearingreview.com/hearing-products/testing-equipment/audiometric-screening-equipment-market-projected-to-reach-3-1-billion-by-2034",
+      "source": "Hearing review",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.audiologyonline.com/releases/phonak-government-services-sponsors-322-29919": {
+      "id": "ab99bcbf7e9b",
+      "url": "https://www.audiologyonline.com/releases/phonak-government-services-sponsors-322-29919",
+      "source": "Audiology online",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://corporate.amplifon.com/en/investors/press-releases/c-pr-stock-grant-assingment-16-12-2026": {
+      "id": "d5f8fc6550e3",
+      "url": "https://corporate.amplifon.com/en/investors/press-releases/c-pr-stock-grant-assingment-16-12-2026",
+      "source": "Amplifon",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://corporate.amplifon.com/en/investors/press-releases/c-pr-information-document-art-71-15-12-2026": {
+      "id": "8bee277ff9cf",
+      "url": "https://corporate.amplifon.com/en/investors/press-releases/c-pr-information-document-art-71-15-12-2026",
+      "source": "Amplifon",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.audiologyonline.com/releases/starkey-cto-dr-achin-bhowmik-29910": {
+      "id": "003fcca6273d",
+      "url": "https://www.audiologyonline.com/releases/starkey-cto-dr-achin-bhowmik-29910",
+      "source": "Audiology online",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.cochlear.com/au/en/corporate/media/media-releases/media-releases/2026/one-million-ears": {
+      "id": "141d13e1781c",
+      "url": "https://www.cochlear.com/au/en/corporate/media/media-releases/media-releases/2026/one-million-ears",
+      "source": "Cochlear",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.audiologyonline.com/releases/starkey-appoints-industry-veteran-mujo-29905": {
+      "id": "a31de9933dfd",
+      "url": "https://www.audiologyonline.com/releases/starkey-appoints-industry-veteran-mujo-29905",
+      "source": "Audiology online",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.entandaudiologynews.com/industry-news/post/interacoustics-advances-vestibular-diagnostics-with-visualeyes-33": {
+      "id": "b4e1982f7af7",
+      "url": "https://www.entandaudiologynews.com/industry-news/post/interacoustics-advances-vestibular-diagnostics-with-visualeyes-33",
+      "source": "ENT Audiology News",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.audiologyonline.com/releases/american-academy-audiology-opens-registration-29902": {
+      "id": "3795b247e939",
+      "url": "https://www.audiologyonline.com/releases/american-academy-audiology-opens-registration-29902",
+      "source": "Audiology online",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://corporate.amplifon.com/en/investors/press-releases/f-pr-closing-gn-hering-acquisition-30-11-2026": {
+      "id": "4e7fdb065741",
+      "url": "https://corporate.amplifon.com/en/investors/press-releases/f-pr-closing-gn-hering-acquisition-30-11-2026",
+      "source": "Amplifon",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://corporate.amplifon.com/en/investors/press-releases/c-pr-change-share-capital-30-11-2026": {
+      "id": "ad1bd91f15fb",
+      "url": "https://corporate.amplifon.com/en/investors/press-releases/c-pr-change-share-capital-30-11-2026",
+      "source": "Amplifon",
+      "first_seen": "2026-12-30T04:18:55+00:00"
+    },
+    "https://www.gn.com/Newsroom/News/2026/November/GN-completes-the-sale-of-Hearing": {
+      "id": "e6c1d279c1c1",
+      "url": "https://www.gn.com/Newsroom/News/2026/November/GN-completes-the-sale-of-Hearing",
+      "source": "GN Group",
+      "first_seen": "2026-12-30T04:18:55+00:00"
     }
   }
 }
